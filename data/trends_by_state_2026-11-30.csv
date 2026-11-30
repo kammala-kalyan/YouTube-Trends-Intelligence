@@ -1,0 +1,829 @@
+state,keyword,interest,batch_id,anchor_used,category,snapshot_date
+Andaman and Nicobar Islands,SIP,3,0,cricket,Finance,2026-11-30
+Andhra Pradesh,SIP,1,0,cricket,Finance,2026-11-30
+Arunachal Pradesh,SIP,5,0,cricket,Finance,2026-11-30
+Assam,SIP,3,0,cricket,Finance,2026-11-30
+Bihar,SIP,2,0,cricket,Finance,2026-11-30
+Chandigarh,SIP,3,0,cricket,Finance,2026-11-30
+Chhattisgarh,SIP,3,0,cricket,Finance,2026-11-30
+Dadra and Nagar Haveli,SIP,3,0,cricket,Finance,2026-11-30
+Daman and Diu,SIP,3,0,cricket,Finance,2026-11-30
+Delhi,SIP,3,0,cricket,Finance,2026-11-30
+Goa,SIP,2,0,cricket,Finance,2026-11-30
+Gujarat,SIP,3,0,cricket,Finance,2026-11-30
+Haryana,SIP,2,0,cricket,Finance,2026-11-30
+Himachal Pradesh,SIP,3,0,cricket,Finance,2026-11-30
+Jammu & Kashmir,SIP,3,0,cricket,Finance,2026-11-30
+Jharkhand,SIP,3,0,cricket,Finance,2026-11-30
+Karnataka,SIP,2,0,cricket,Finance,2026-11-30
+Kerala,SIP,1,0,cricket,Finance,2026-11-30
+Lakshadweep,SIP,0,0,cricket,Finance,2026-11-30
+Madhya Pradesh,SIP,3,0,cricket,Finance,2026-11-30
+Maharashtra,SIP,2,0,cricket,Finance,2026-11-30
+Manipur,SIP,2,0,cricket,Finance,2026-11-30
+Meghalaya,SIP,2,0,cricket,Finance,2026-11-30
+Mizoram,SIP,2,0,cricket,Finance,2026-11-30
+Nagaland,SIP,3,0,cricket,Finance,2026-11-30
+Odisha,SIP,1,0,cricket,Finance,2026-11-30
+Puducherry,SIP,2,0,cricket,Finance,2026-11-30
+Punjab,SIP,2,0,cricket,Finance,2026-11-30
+Rajasthan,SIP,2,0,cricket,Finance,2026-11-30
+Sikkim,SIP,5,0,cricket,Finance,2026-11-30
+Tamil Nadu,SIP,2,0,cricket,Finance,2026-11-30
+Telangana,SIP,1,0,cricket,Finance,2026-11-30
+Tripura,SIP,4,0,cricket,Finance,2026-11-30
+Uttar Pradesh,SIP,2,0,cricket,Finance,2026-11-30
+Uttarakhand,SIP,2,0,cricket,Finance,2026-11-30
+West Bengal,SIP,2,0,cricket,Finance,2026-11-30
+Andaman and Nicobar Islands,Excel,8,0,cricket,Education,2026-11-30
+Andhra Pradesh,Excel,11,0,cricket,Education,2026-11-30
+Arunachal Pradesh,Excel,16,0,cricket,Education,2026-11-30
+Assam,Excel,8,0,cricket,Education,2026-11-30
+Bihar,Excel,8,0,cricket,Education,2026-11-30
+Chandigarh,Excel,10,0,cricket,Education,2026-11-30
+Chhattisgarh,Excel,16,0,cricket,Education,2026-11-30
+Dadra and Nagar Haveli,Excel,14,0,cricket,Education,2026-11-30
+Daman and Diu,Excel,11,0,cricket,Education,2026-11-30
+Delhi,Excel,15,0,cricket,Education,2026-11-30
+Goa,Excel,7,0,cricket,Education,2026-11-30
+Gujarat,Excel,9,0,cricket,Education,2026-11-30
+Haryana,Excel,13,0,cricket,Education,2026-11-30
+Himachal Pradesh,Excel,12,0,cricket,Education,2026-11-30
+Jammu & Kashmir,Excel,7,0,cricket,Education,2026-11-30
+Jharkhand,Excel,12,0,cricket,Education,2026-11-30
+Karnataka,Excel,11,0,cricket,Education,2026-11-30
+Kerala,Excel,7,0,cricket,Education,2026-11-30
+Lakshadweep,Excel,0,0,cricket,Education,2026-11-30
+Madhya Pradesh,Excel,11,0,cricket,Education,2026-11-30
+Maharashtra,Excel,11,0,cricket,Education,2026-11-30
+Manipur,Excel,10,0,cricket,Education,2026-11-30
+Meghalaya,Excel,10,0,cricket,Education,2026-11-30
+Mizoram,Excel,14,0,cricket,Education,2026-11-30
+Nagaland,Excel,9,0,cricket,Education,2026-11-30
+Odisha,Excel,9,0,cricket,Education,2026-11-30
+Puducherry,Excel,13,0,cricket,Education,2026-11-30
+Punjab,Excel,8,0,cricket,Education,2026-11-30
+Rajasthan,Excel,9,0,cricket,Education,2026-11-30
+Sikkim,Excel,16,0,cricket,Education,2026-11-30
+Tamil Nadu,Excel,13,0,cricket,Education,2026-11-30
+Telangana,Excel,11,0,cricket,Education,2026-11-30
+Tripura,Excel,10,0,cricket,Education,2026-11-30
+Uttar Pradesh,Excel,10,0,cricket,Education,2026-11-30
+Uttarakhand,Excel,13,0,cricket,Education,2026-11-30
+West Bengal,Excel,9,0,cricket,Education,2026-11-30
+Andaman and Nicobar Islands,GTA 5,16,0,cricket,Gaming,2026-11-30
+Andhra Pradesh,GTA 5,15,0,cricket,Gaming,2026-11-30
+Arunachal Pradesh,GTA 5,17,0,cricket,Gaming,2026-11-30
+Assam,GTA 5,11,0,cricket,Gaming,2026-11-30
+Bihar,GTA 5,10,0,cricket,Gaming,2026-11-30
+Chandigarh,GTA 5,26,0,cricket,Gaming,2026-11-30
+Chhattisgarh,GTA 5,17,0,cricket,Gaming,2026-11-30
+Dadra and Nagar Haveli,GTA 5,19,0,cricket,Gaming,2026-11-30
+Daman and Diu,GTA 5,19,0,cricket,Gaming,2026-11-30
+Delhi,GTA 5,25,0,cricket,Gaming,2026-11-30
+Goa,GTA 5,13,0,cricket,Gaming,2026-11-30
+Gujarat,GTA 5,18,0,cricket,Gaming,2026-11-30
+Haryana,GTA 5,27,0,cricket,Gaming,2026-11-30
+Himachal Pradesh,GTA 5,19,0,cricket,Gaming,2026-11-30
+Jammu & Kashmir,GTA 5,11,0,cricket,Gaming,2026-11-30
+Jharkhand,GTA 5,15,0,cricket,Gaming,2026-11-30
+Karnataka,GTA 5,10,0,cricket,Gaming,2026-11-30
+Kerala,GTA 5,31,0,cricket,Gaming,2026-11-30
+Lakshadweep,GTA 5,0,0,cricket,Gaming,2026-11-30
+Madhya Pradesh,GTA 5,15,0,cricket,Gaming,2026-11-30
+Maharashtra,GTA 5,15,0,cricket,Gaming,2026-11-30
+Manipur,GTA 5,24,0,cricket,Gaming,2026-11-30
+Meghalaya,GTA 5,19,0,cricket,Gaming,2026-11-30
+Mizoram,GTA 5,34,0,cricket,Gaming,2026-11-30
+Nagaland,GTA 5,19,0,cricket,Gaming,2026-11-30
+Odisha,GTA 5,7,0,cricket,Gaming,2026-11-30
+Puducherry,GTA 5,19,0,cricket,Gaming,2026-11-30
+Punjab,GTA 5,31,0,cricket,Gaming,2026-11-30
+Rajasthan,GTA 5,20,0,cricket,Gaming,2026-11-30
+Sikkim,GTA 5,16,0,cricket,Gaming,2026-11-30
+Tamil Nadu,GTA 5,14,0,cricket,Gaming,2026-11-30
+Telangana,GTA 5,15,0,cricket,Gaming,2026-11-30
+Tripura,GTA 5,11,0,cricket,Gaming,2026-11-30
+Uttar Pradesh,GTA 5,17,0,cricket,Gaming,2026-11-30
+Uttarakhand,GTA 5,22,0,cricket,Gaming,2026-11-30
+West Bengal,GTA 5,9,0,cricket,Gaming,2026-11-30
+Andaman and Nicobar Islands,chicken recipe,27,0,cricket,Food,2026-11-30
+Andhra Pradesh,chicken recipe,19,0,cricket,Food,2026-11-30
+Arunachal Pradesh,chicken recipe,22,0,cricket,Food,2026-11-30
+Assam,chicken recipe,19,0,cricket,Food,2026-11-30
+Bihar,chicken recipe,9,0,cricket,Food,2026-11-30
+Chandigarh,chicken recipe,7,0,cricket,Food,2026-11-30
+Chhattisgarh,chicken recipe,11,0,cricket,Food,2026-11-30
+Dadra and Nagar Haveli,chicken recipe,13,0,cricket,Food,2026-11-30
+Daman and Diu,chicken recipe,16,0,cricket,Food,2026-11-30
+Delhi,chicken recipe,14,0,cricket,Food,2026-11-30
+Goa,chicken recipe,27,0,cricket,Food,2026-11-30
+Gujarat,chicken recipe,10,0,cricket,Food,2026-11-30
+Haryana,chicken recipe,5,0,cricket,Food,2026-11-30
+Himachal Pradesh,chicken recipe,6,0,cricket,Food,2026-11-30
+Jammu & Kashmir,chicken recipe,10,0,cricket,Food,2026-11-30
+Jharkhand,chicken recipe,15,0,cricket,Food,2026-11-30
+Karnataka,chicken recipe,24,0,cricket,Food,2026-11-30
+Kerala,chicken recipe,36,0,cricket,Food,2026-11-30
+Lakshadweep,chicken recipe,0,0,cricket,Food,2026-11-30
+Madhya Pradesh,chicken recipe,7,0,cricket,Food,2026-11-30
+Maharashtra,chicken recipe,18,0,cricket,Food,2026-11-30
+Manipur,chicken recipe,21,0,cricket,Food,2026-11-30
+Meghalaya,chicken recipe,27,0,cricket,Food,2026-11-30
+Mizoram,chicken recipe,22,0,cricket,Food,2026-11-30
+Nagaland,chicken recipe,20,0,cricket,Food,2026-11-30
+Odisha,chicken recipe,13,0,cricket,Food,2026-11-30
+Puducherry,chicken recipe,27,0,cricket,Food,2026-11-30
+Punjab,chicken recipe,6,0,cricket,Food,2026-11-30
+Rajasthan,chicken recipe,5,0,cricket,Food,2026-11-30
+Sikkim,chicken recipe,27,0,cricket,Food,2026-11-30
+Tamil Nadu,chicken recipe,24,0,cricket,Food,2026-11-30
+Telangana,chicken recipe,20,0,cricket,Food,2026-11-30
+Tripura,chicken recipe,19,0,cricket,Food,2026-11-30
+Uttar Pradesh,chicken recipe,10,0,cricket,Food,2026-11-30
+Uttarakhand,chicken recipe,11,0,cricket,Food,2026-11-30
+West Bengal,chicken recipe,29,0,cricket,Food,2026-11-30
+Andaman and Nicobar Islands,cricket,46,0,cricket,Anchor,2026-11-30
+Andhra Pradesh,cricket,54,0,cricket,Anchor,2026-11-30
+Arunachal Pradesh,cricket,40,0,cricket,Anchor,2026-11-30
+Assam,cricket,59,0,cricket,Anchor,2026-11-30
+Bihar,cricket,71,0,cricket,Anchor,2026-11-30
+Chandigarh,cricket,54,0,cricket,Anchor,2026-11-30
+Chhattisgarh,cricket,53,0,cricket,Anchor,2026-11-30
+Dadra and Nagar Haveli,cricket,51,0,cricket,Anchor,2026-11-30
+Daman and Diu,cricket,51,0,cricket,Anchor,2026-11-30
+Delhi,cricket,43,0,cricket,Anchor,2026-11-30
+Goa,cricket,51,0,cricket,Anchor,2026-11-30
+Gujarat,cricket,60,0,cricket,Anchor,2026-11-30
+Haryana,cricket,53,0,cricket,Anchor,2026-11-30
+Himachal Pradesh,cricket,60,0,cricket,Anchor,2026-11-30
+Jammu & Kashmir,cricket,69,0,cricket,Anchor,2026-11-30
+Jharkhand,cricket,55,0,cricket,Anchor,2026-11-30
+Karnataka,cricket,53,0,cricket,Anchor,2026-11-30
+Kerala,cricket,25,0,cricket,Anchor,2026-11-30
+Lakshadweep,cricket,0,0,cricket,Anchor,2026-11-30
+Madhya Pradesh,cricket,64,0,cricket,Anchor,2026-11-30
+Maharashtra,cricket,54,0,cricket,Anchor,2026-11-30
+Manipur,cricket,43,0,cricket,Anchor,2026-11-30
+Meghalaya,cricket,42,0,cricket,Anchor,2026-11-30
+Mizoram,cricket,28,0,cricket,Anchor,2026-11-30
+Nagaland,cricket,49,0,cricket,Anchor,2026-11-30
+Odisha,cricket,70,0,cricket,Anchor,2026-11-30
+Puducherry,cricket,39,0,cricket,Anchor,2026-11-30
+Punjab,cricket,53,0,cricket,Anchor,2026-11-30
+Rajasthan,cricket,64,0,cricket,Anchor,2026-11-30
+Sikkim,cricket,36,0,cricket,Anchor,2026-11-30
+Tamil Nadu,cricket,47,0,cricket,Anchor,2026-11-30
+Telangana,cricket,53,0,cricket,Anchor,2026-11-30
+Tripura,cricket,56,0,cricket,Anchor,2026-11-30
+Uttar Pradesh,cricket,61,0,cricket,Anchor,2026-11-30
+Uttarakhand,cricket,52,0,cricket,Anchor,2026-11-30
+West Bengal,cricket,51,0,cricket,Anchor,2026-11-30
+Andaman and Nicobar Islands,WWE,15,1,cricket,Sports,2026-11-30
+Andhra Pradesh,WWE,8,1,cricket,Sports,2026-11-30
+Arunachal Pradesh,WWE,23,1,cricket,Sports,2026-11-30
+Assam,WWE,25,1,cricket,Sports,2026-11-30
+Bihar,WWE,14,1,cricket,Sports,2026-11-30
+Chandigarh,WWE,23,1,cricket,Sports,2026-11-30
+Chhattisgarh,WWE,20,1,cricket,Sports,2026-11-30
+Dadra and Nagar Haveli,WWE,16,1,cricket,Sports,2026-11-30
+Daman and Diu,WWE,15,1,cricket,Sports,2026-11-30
+Delhi,WWE,24,1,cricket,Sports,2026-11-30
+Goa,WWE,15,1,cricket,Sports,2026-11-30
+Gujarat,WWE,18,1,cricket,Sports,2026-11-30
+Haryana,WWE,21,1,cricket,Sports,2026-11-30
+Himachal Pradesh,WWE,25,1,cricket,Sports,2026-11-30
+Jammu & Kashmir,WWE,13,1,cricket,Sports,2026-11-30
+Jharkhand,WWE,16,1,cricket,Sports,2026-11-30
+Karnataka,WWE,13,1,cricket,Sports,2026-11-30
+Kerala,WWE,17,1,cricket,Sports,2026-11-30
+Lakshadweep,WWE,0,1,cricket,Sports,2026-11-30
+Madhya Pradesh,WWE,18,1,cricket,Sports,2026-11-30
+Maharashtra,WWE,17,1,cricket,Sports,2026-11-30
+Manipur,WWE,28,1,cricket,Sports,2026-11-30
+Meghalaya,WWE,29,1,cricket,Sports,2026-11-30
+Mizoram,WWE,23,1,cricket,Sports,2026-11-30
+Nagaland,WWE,26,1,cricket,Sports,2026-11-30
+Odisha,WWE,16,1,cricket,Sports,2026-11-30
+Puducherry,WWE,11,1,cricket,Sports,2026-11-30
+Punjab,WWE,21,1,cricket,Sports,2026-11-30
+Rajasthan,WWE,18,1,cricket,Sports,2026-11-30
+Sikkim,WWE,19,1,cricket,Sports,2026-11-30
+Tamil Nadu,WWE,13,1,cricket,Sports,2026-11-30
+Telangana,WWE,10,1,cricket,Sports,2026-11-30
+Tripura,WWE,24,1,cricket,Sports,2026-11-30
+Uttar Pradesh,WWE,20,1,cricket,Sports,2026-11-30
+Uttarakhand,WWE,20,1,cricket,Sports,2026-11-30
+West Bengal,WWE,17,1,cricket,Sports,2026-11-30
+Andaman and Nicobar Islands,weight loss,7,1,cricket,Health & Fitness,2026-11-30
+Andhra Pradesh,weight loss,7,1,cricket,Health & Fitness,2026-11-30
+Arunachal Pradesh,weight loss,8,1,cricket,Health & Fitness,2026-11-30
+Assam,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Bihar,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Chandigarh,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Chhattisgarh,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Dadra and Nagar Haveli,weight loss,10,1,cricket,Health & Fitness,2026-11-30
+Daman and Diu,weight loss,8,1,cricket,Health & Fitness,2026-11-30
+Delhi,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Goa,weight loss,8,1,cricket,Health & Fitness,2026-11-30
+Gujarat,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Haryana,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Himachal Pradesh,weight loss,7,1,cricket,Health & Fitness,2026-11-30
+Jammu & Kashmir,weight loss,5,1,cricket,Health & Fitness,2026-11-30
+Jharkhand,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Karnataka,weight loss,8,1,cricket,Health & Fitness,2026-11-30
+Kerala,weight loss,18,1,cricket,Health & Fitness,2026-11-30
+Lakshadweep,weight loss,0,1,cricket,Health & Fitness,2026-11-30
+Madhya Pradesh,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Maharashtra,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Manipur,weight loss,3,1,cricket,Health & Fitness,2026-11-30
+Meghalaya,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Mizoram,weight loss,3,1,cricket,Health & Fitness,2026-11-30
+Nagaland,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Odisha,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Puducherry,weight loss,12,1,cricket,Health & Fitness,2026-11-30
+Punjab,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+Rajasthan,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Sikkim,weight loss,10,1,cricket,Health & Fitness,2026-11-30
+Tamil Nadu,weight loss,11,1,cricket,Health & Fitness,2026-11-30
+Telangana,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Tripura,weight loss,4,1,cricket,Health & Fitness,2026-11-30
+Uttar Pradesh,weight loss,6,1,cricket,Health & Fitness,2026-11-30
+Uttarakhand,weight loss,9,1,cricket,Health & Fitness,2026-11-30
+West Bengal,weight loss,7,1,cricket,Health & Fitness,2026-11-30
+Andaman and Nicobar Islands,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Andhra Pradesh,hairstyle,6,1,cricket,Beauty & Lifestyle,2026-11-30
+Arunachal Pradesh,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Assam,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Bihar,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Chandigarh,hairstyle,13,1,cricket,Beauty & Lifestyle,2026-11-30
+Chhattisgarh,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Dadra and Nagar Haveli,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Daman and Diu,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Delhi,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Goa,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Gujarat,hairstyle,11,1,cricket,Beauty & Lifestyle,2026-11-30
+Haryana,hairstyle,12,1,cricket,Beauty & Lifestyle,2026-11-30
+Himachal Pradesh,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Jammu & Kashmir,hairstyle,5,1,cricket,Beauty & Lifestyle,2026-11-30
+Jharkhand,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Karnataka,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Kerala,hairstyle,23,1,cricket,Beauty & Lifestyle,2026-11-30
+Lakshadweep,hairstyle,0,1,cricket,Beauty & Lifestyle,2026-11-30
+Madhya Pradesh,hairstyle,11,1,cricket,Beauty & Lifestyle,2026-11-30
+Maharashtra,hairstyle,13,1,cricket,Beauty & Lifestyle,2026-11-30
+Manipur,hairstyle,6,1,cricket,Beauty & Lifestyle,2026-11-30
+Meghalaya,hairstyle,7,1,cricket,Beauty & Lifestyle,2026-11-30
+Mizoram,hairstyle,5,1,cricket,Beauty & Lifestyle,2026-11-30
+Nagaland,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Odisha,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Puducherry,hairstyle,9,1,cricket,Beauty & Lifestyle,2026-11-30
+Punjab,hairstyle,12,1,cricket,Beauty & Lifestyle,2026-11-30
+Rajasthan,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Sikkim,hairstyle,6,1,cricket,Beauty & Lifestyle,2026-11-30
+Tamil Nadu,hairstyle,9,1,cricket,Beauty & Lifestyle,2026-11-30
+Telangana,hairstyle,7,1,cricket,Beauty & Lifestyle,2026-11-30
+Tripura,hairstyle,8,1,cricket,Beauty & Lifestyle,2026-11-30
+Uttar Pradesh,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+Uttarakhand,hairstyle,10,1,cricket,Beauty & Lifestyle,2026-11-30
+West Bengal,hairstyle,12,1,cricket,Beauty & Lifestyle,2026-11-30
+Andaman and Nicobar Islands,rhymes,43,1,cricket,Kids & Family,2026-11-30
+Andhra Pradesh,rhymes,51,1,cricket,Kids & Family,2026-11-30
+Arunachal Pradesh,rhymes,38,1,cricket,Kids & Family,2026-11-30
+Assam,rhymes,22,1,cricket,Kids & Family,2026-11-30
+Bihar,rhymes,10,1,cricket,Kids & Family,2026-11-30
+Chandigarh,rhymes,12,1,cricket,Kids & Family,2026-11-30
+Chhattisgarh,rhymes,11,1,cricket,Kids & Family,2026-11-30
+Dadra and Nagar Haveli,rhymes,13,1,cricket,Kids & Family,2026-11-30
+Daman and Diu,rhymes,11,1,cricket,Kids & Family,2026-11-30
+Delhi,rhymes,14,1,cricket,Kids & Family,2026-11-30
+Goa,rhymes,17,1,cricket,Kids & Family,2026-11-30
+Gujarat,rhymes,10,1,cricket,Kids & Family,2026-11-30
+Haryana,rhymes,10,1,cricket,Kids & Family,2026-11-30
+Himachal Pradesh,rhymes,10,1,cricket,Kids & Family,2026-11-30
+Jammu & Kashmir,rhymes,23,1,cricket,Kids & Family,2026-11-30
+Jharkhand,rhymes,15,1,cricket,Kids & Family,2026-11-30
+Karnataka,rhymes,32,1,cricket,Kids & Family,2026-11-30
+Kerala,rhymes,13,1,cricket,Kids & Family,2026-11-30
+Lakshadweep,rhymes,0,1,cricket,Kids & Family,2026-11-30
+Madhya Pradesh,rhymes,8,1,cricket,Kids & Family,2026-11-30
+Maharashtra,rhymes,9,1,cricket,Kids & Family,2026-11-30
+Manipur,rhymes,51,1,cricket,Kids & Family,2026-11-30
+Meghalaya,rhymes,40,1,cricket,Kids & Family,2026-11-30
+Mizoram,rhymes,63,1,cricket,Kids & Family,2026-11-30
+Nagaland,rhymes,42,1,cricket,Kids & Family,2026-11-30
+Odisha,rhymes,13,1,cricket,Kids & Family,2026-11-30
+Puducherry,rhymes,45,1,cricket,Kids & Family,2026-11-30
+Punjab,rhymes,12,1,cricket,Kids & Family,2026-11-30
+Rajasthan,rhymes,6,1,cricket,Kids & Family,2026-11-30
+Sikkim,rhymes,39,1,cricket,Kids & Family,2026-11-30
+Tamil Nadu,rhymes,45,1,cricket,Kids & Family,2026-11-30
+Telangana,rhymes,48,1,cricket,Kids & Family,2026-11-30
+Tripura,rhymes,43,1,cricket,Kids & Family,2026-11-30
+Uttar Pradesh,rhymes,8,1,cricket,Kids & Family,2026-11-30
+Uttarakhand,rhymes,12,1,cricket,Kids & Family,2026-11-30
+West Bengal,rhymes,12,1,cricket,Kids & Family,2026-11-30
+Andaman and Nicobar Islands,cricket,27,1,cricket,Anchor,2026-11-30
+Andhra Pradesh,cricket,28,1,cricket,Anchor,2026-11-30
+Arunachal Pradesh,cricket,23,1,cricket,Anchor,2026-11-30
+Assam,cricket,41,1,cricket,Anchor,2026-11-30
+Bihar,cricket,64,1,cricket,Anchor,2026-11-30
+Chandigarh,cricket,43,1,cricket,Anchor,2026-11-30
+Chhattisgarh,cricket,50,1,cricket,Anchor,2026-11-30
+Dadra and Nagar Haveli,cricket,53,1,cricket,Anchor,2026-11-30
+Daman and Diu,cricket,56,1,cricket,Anchor,2026-11-30
+Delhi,cricket,43,1,cricket,Anchor,2026-11-30
+Goa,cricket,50,1,cricket,Anchor,2026-11-30
+Gujarat,cricket,55,1,cricket,Anchor,2026-11-30
+Haryana,cricket,48,1,cricket,Anchor,2026-11-30
+Himachal Pradesh,cricket,48,1,cricket,Anchor,2026-11-30
+Jammu & Kashmir,cricket,54,1,cricket,Anchor,2026-11-30
+Jharkhand,cricket,53,1,cricket,Anchor,2026-11-30
+Karnataka,cricket,37,1,cricket,Anchor,2026-11-30
+Kerala,cricket,29,1,cricket,Anchor,2026-11-30
+Lakshadweep,cricket,0,1,cricket,Anchor,2026-11-30
+Madhya Pradesh,cricket,57,1,cricket,Anchor,2026-11-30
+Maharashtra,cricket,52,1,cricket,Anchor,2026-11-30
+Manipur,cricket,12,1,cricket,Anchor,2026-11-30
+Meghalaya,cricket,20,1,cricket,Anchor,2026-11-30
+Mizoram,cricket,6,1,cricket,Anchor,2026-11-30
+Nagaland,cricket,20,1,cricket,Anchor,2026-11-30
+Odisha,cricket,59,1,cricket,Anchor,2026-11-30
+Puducherry,cricket,23,1,cricket,Anchor,2026-11-30
+Punjab,cricket,46,1,cricket,Anchor,2026-11-30
+Rajasthan,cricket,60,1,cricket,Anchor,2026-11-30
+Sikkim,cricket,26,1,cricket,Anchor,2026-11-30
+Tamil Nadu,cricket,22,1,cricket,Anchor,2026-11-30
+Telangana,cricket,29,1,cricket,Anchor,2026-11-30
+Tripura,cricket,21,1,cricket,Anchor,2026-11-30
+Uttar Pradesh,cricket,56,1,cricket,Anchor,2026-11-30
+Uttarakhand,cricket,49,1,cricket,Anchor,2026-11-30
+West Bengal,cricket,52,1,cricket,Anchor,2026-11-30
+Andaman and Nicobar Islands,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Andhra Pradesh,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Arunachal Pradesh,study motivation,3,2,cricket,Motivation & Self-improvement,2026-11-30
+Assam,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Bihar,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Chandigarh,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Chhattisgarh,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Dadra and Nagar Haveli,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Daman and Diu,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Delhi,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Goa,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Gujarat,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Haryana,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Himachal Pradesh,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Jammu & Kashmir,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Jharkhand,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Karnataka,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Kerala,study motivation,5,2,cricket,Motivation & Self-improvement,2026-11-30
+Lakshadweep,study motivation,0,2,cricket,Motivation & Self-improvement,2026-11-30
+Madhya Pradesh,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Maharashtra,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Manipur,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Meghalaya,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Mizoram,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Nagaland,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Odisha,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Puducherry,study motivation,3,2,cricket,Motivation & Self-improvement,2026-11-30
+Punjab,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Rajasthan,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Sikkim,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+Tamil Nadu,study motivation,3,2,cricket,Motivation & Self-improvement,2026-11-30
+Telangana,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Tripura,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Uttar Pradesh,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Uttarakhand,study motivation,2,2,cricket,Motivation & Self-improvement,2026-11-30
+West Bengal,study motivation,1,2,cricket,Motivation & Self-improvement,2026-11-30
+Andaman and Nicobar Islands,dog,46,2,cricket,Pets & Animals,2026-11-30
+Andhra Pradesh,dog,41,2,cricket,Pets & Animals,2026-11-30
+Arunachal Pradesh,dog,59,2,cricket,Pets & Animals,2026-11-30
+Assam,dog,42,2,cricket,Pets & Animals,2026-11-30
+Bihar,dog,31,2,cricket,Pets & Animals,2026-11-30
+Chandigarh,dog,53,2,cricket,Pets & Animals,2026-11-30
+Chhattisgarh,dog,36,2,cricket,Pets & Animals,2026-11-30
+Dadra and Nagar Haveli,dog,29,2,cricket,Pets & Animals,2026-11-30
+Daman and Diu,dog,28,2,cricket,Pets & Animals,2026-11-30
+Delhi,dog,47,2,cricket,Pets & Animals,2026-11-30
+Goa,dog,34,2,cricket,Pets & Animals,2026-11-30
+Gujarat,dog,32,2,cricket,Pets & Animals,2026-11-30
+Haryana,dog,49,2,cricket,Pets & Animals,2026-11-30
+Himachal Pradesh,dog,48,2,cricket,Pets & Animals,2026-11-30
+Jammu & Kashmir,dog,36,2,cricket,Pets & Animals,2026-11-30
+Jharkhand,dog,35,2,cricket,Pets & Animals,2026-11-30
+Karnataka,dog,43,2,cricket,Pets & Animals,2026-11-30
+Kerala,dog,60,2,cricket,Pets & Animals,2026-11-30
+Lakshadweep,dog,0,2,cricket,Pets & Animals,2026-11-30
+Madhya Pradesh,dog,32,2,cricket,Pets & Animals,2026-11-30
+Maharashtra,dog,35,2,cricket,Pets & Animals,2026-11-30
+Manipur,dog,67,2,cricket,Pets & Animals,2026-11-30
+Meghalaya,dog,59,2,cricket,Pets & Animals,2026-11-30
+Mizoram,dog,83,2,cricket,Pets & Animals,2026-11-30
+Nagaland,dog,61,2,cricket,Pets & Animals,2026-11-30
+Odisha,dog,29,2,cricket,Pets & Animals,2026-11-30
+Puducherry,dog,47,2,cricket,Pets & Animals,2026-11-30
+Punjab,dog,49,2,cricket,Pets & Animals,2026-11-30
+Rajasthan,dog,32,2,cricket,Pets & Animals,2026-11-30
+Sikkim,dog,51,2,cricket,Pets & Animals,2026-11-30
+Tamil Nadu,dog,48,2,cricket,Pets & Animals,2026-11-30
+Telangana,dog,43,2,cricket,Pets & Animals,2026-11-30
+Tripura,dog,56,2,cricket,Pets & Animals,2026-11-30
+Uttar Pradesh,dog,39,2,cricket,Pets & Animals,2026-11-30
+Uttarakhand,dog,41,2,cricket,Pets & Animals,2026-11-30
+West Bengal,dog,49,2,cricket,Pets & Animals,2026-11-30
+Andaman and Nicobar Islands,cricket,53,2,cricket,Anchor,2026-11-30
+Andhra Pradesh,cricket,58,2,cricket,Anchor,2026-11-30
+Arunachal Pradesh,cricket,38,2,cricket,Anchor,2026-11-30
+Assam,cricket,56,2,cricket,Anchor,2026-11-30
+Bihar,cricket,67,2,cricket,Anchor,2026-11-30
+Chandigarh,cricket,46,2,cricket,Anchor,2026-11-30
+Chhattisgarh,cricket,62,2,cricket,Anchor,2026-11-30
+Dadra and Nagar Haveli,cricket,70,2,cricket,Anchor,2026-11-30
+Daman and Diu,cricket,71,2,cricket,Anchor,2026-11-30
+Delhi,cricket,52,2,cricket,Anchor,2026-11-30
+Goa,cricket,65,2,cricket,Anchor,2026-11-30
+Gujarat,cricket,67,2,cricket,Anchor,2026-11-30
+Haryana,cricket,50,2,cricket,Anchor,2026-11-30
+Himachal Pradesh,cricket,51,2,cricket,Anchor,2026-11-30
+Jammu & Kashmir,cricket,63,2,cricket,Anchor,2026-11-30
+Jharkhand,cricket,63,2,cricket,Anchor,2026-11-30
+Karnataka,cricket,56,2,cricket,Anchor,2026-11-30
+Kerala,cricket,35,2,cricket,Anchor,2026-11-30
+Lakshadweep,cricket,0,2,cricket,Anchor,2026-11-30
+Madhya Pradesh,cricket,67,2,cricket,Anchor,2026-11-30
+Maharashtra,cricket,64,2,cricket,Anchor,2026-11-30
+Manipur,cricket,31,2,cricket,Anchor,2026-11-30
+Meghalaya,cricket,39,2,cricket,Anchor,2026-11-30
+Mizoram,cricket,15,2,cricket,Anchor,2026-11-30
+Nagaland,cricket,38,2,cricket,Anchor,2026-11-30
+Odisha,cricket,70,2,cricket,Anchor,2026-11-30
+Puducherry,cricket,50,2,cricket,Anchor,2026-11-30
+Punjab,cricket,50,2,cricket,Anchor,2026-11-30
+Rajasthan,cricket,66,2,cricket,Anchor,2026-11-30
+Sikkim,cricket,47,2,cricket,Anchor,2026-11-30
+Tamil Nadu,cricket,49,2,cricket,Anchor,2026-11-30
+Telangana,cricket,56,2,cricket,Anchor,2026-11-30
+Tripura,cricket,43,2,cricket,Anchor,2026-11-30
+Uttar Pradesh,cricket,60,2,cricket,Anchor,2026-11-30
+Uttarakhand,cricket,57,2,cricket,Anchor,2026-11-30
+West Bengal,cricket,50,2,cricket,Anchor,2026-11-30
+Andaman and Nicobar Islands,AI tools,4,3,Excel,Tech,2026-11-30
+Andhra Pradesh,AI tools,4,3,Excel,Tech,2026-11-30
+Arunachal Pradesh,AI tools,2,3,Excel,Tech,2026-11-30
+Assam,AI tools,2,3,Excel,Tech,2026-11-30
+Bihar,AI tools,2,3,Excel,Tech,2026-11-30
+Chandigarh,AI tools,2,3,Excel,Tech,2026-11-30
+Chhattisgarh,AI tools,3,3,Excel,Tech,2026-11-30
+Dadra and Nagar Haveli,AI tools,3,3,Excel,Tech,2026-11-30
+Daman and Diu,AI tools,2,3,Excel,Tech,2026-11-30
+Delhi,AI tools,3,3,Excel,Tech,2026-11-30
+Goa,AI tools,5,3,Excel,Tech,2026-11-30
+Gujarat,AI tools,3,3,Excel,Tech,2026-11-30
+Haryana,AI tools,3,3,Excel,Tech,2026-11-30
+Himachal Pradesh,AI tools,2,3,Excel,Tech,2026-11-30
+Jammu & Kashmir,AI tools,2,3,Excel,Tech,2026-11-30
+Jharkhand,AI tools,3,3,Excel,Tech,2026-11-30
+Karnataka,AI tools,4,3,Excel,Tech,2026-11-30
+Kerala,AI tools,3,3,Excel,Tech,2026-11-30
+Lakshadweep,AI tools,0,3,Excel,Tech,2026-11-30
+Madhya Pradesh,AI tools,2,3,Excel,Tech,2026-11-30
+Maharashtra,AI tools,3,3,Excel,Tech,2026-11-30
+Manipur,AI tools,2,3,Excel,Tech,2026-11-30
+Meghalaya,AI tools,4,3,Excel,Tech,2026-11-30
+Mizoram,AI tools,4,3,Excel,Tech,2026-11-30
+Nagaland,AI tools,4,3,Excel,Tech,2026-11-30
+Odisha,AI tools,2,3,Excel,Tech,2026-11-30
+Puducherry,AI tools,4,3,Excel,Tech,2026-11-30
+Punjab,AI tools,3,3,Excel,Tech,2026-11-30
+Rajasthan,AI tools,3,3,Excel,Tech,2026-11-30
+Sikkim,AI tools,4,3,Excel,Tech,2026-11-30
+Tamil Nadu,AI tools,2,3,Excel,Tech,2026-11-30
+Telangana,AI tools,3,3,Excel,Tech,2026-11-30
+Tripura,AI tools,2,3,Excel,Tech,2026-11-30
+Uttar Pradesh,AI tools,3,3,Excel,Tech,2026-11-30
+Uttarakhand,AI tools,3,3,Excel,Tech,2026-11-30
+West Bengal,AI tools,2,3,Excel,Tech,2026-11-30
+Andaman and Nicobar Islands,রান্না,5,3,Excel,Food,2026-11-30
+Andhra Pradesh,রান্না,0,3,Excel,Food,2026-11-30
+Arunachal Pradesh,রান্না,1,3,Excel,Food,2026-11-30
+Assam,রান্না,3,3,Excel,Food,2026-11-30
+Bihar,রান্না,0,3,Excel,Food,2026-11-30
+Chandigarh,রান্না,0,3,Excel,Food,2026-11-30
+Chhattisgarh,রান্না,0,3,Excel,Food,2026-11-30
+Dadra and Nagar Haveli,রান্না,0,3,Excel,Food,2026-11-30
+Daman and Diu,রান্না,0,3,Excel,Food,2026-11-30
+Delhi,রান্না,0,3,Excel,Food,2026-11-30
+Goa,রান্না,0,3,Excel,Food,2026-11-30
+Gujarat,রান্না,0,3,Excel,Food,2026-11-30
+Haryana,রান্না,0,3,Excel,Food,2026-11-30
+Himachal Pradesh,রান্না,0,3,Excel,Food,2026-11-30
+Jammu & Kashmir,রান্না,0,3,Excel,Food,2026-11-30
+Jharkhand,রান্না,0,3,Excel,Food,2026-11-30
+Karnataka,রান্না,0,3,Excel,Food,2026-11-30
+Kerala,রান্না,0,3,Excel,Food,2026-11-30
+Lakshadweep,রান্না,0,3,Excel,Food,2026-11-30
+Madhya Pradesh,রান্না,0,3,Excel,Food,2026-11-30
+Maharashtra,রান্না,0,3,Excel,Food,2026-11-30
+Manipur,রান্না,5,3,Excel,Food,2026-11-30
+Meghalaya,রান্না,3,3,Excel,Food,2026-11-30
+Mizoram,রান্না,1,3,Excel,Food,2026-11-30
+Nagaland,রান্না,4,3,Excel,Food,2026-11-30
+Odisha,রান্না,0,3,Excel,Food,2026-11-30
+Puducherry,রান্না,0,3,Excel,Food,2026-11-30
+Punjab,রান্না,0,3,Excel,Food,2026-11-30
+Rajasthan,রান্না,0,3,Excel,Food,2026-11-30
+Sikkim,রান্না,3,3,Excel,Food,2026-11-30
+Tamil Nadu,রান্না,0,3,Excel,Food,2026-11-30
+Telangana,রান্না,0,3,Excel,Food,2026-11-30
+Tripura,রান্না,9,3,Excel,Food,2026-11-30
+Uttar Pradesh,রান্না,0,3,Excel,Food,2026-11-30
+Uttarakhand,রান্না,0,3,Excel,Food,2026-11-30
+West Bengal,রান্না,24,3,Excel,Food,2026-11-30
+Andaman and Nicobar Islands,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Andhra Pradesh,తెలుగు సినిమా,13,3,Excel,Movies,2026-11-30
+Arunachal Pradesh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Assam,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Bihar,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Chandigarh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Chhattisgarh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Dadra and Nagar Haveli,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Daman and Diu,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Delhi,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Goa,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Gujarat,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Haryana,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Himachal Pradesh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Jammu & Kashmir,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Jharkhand,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Karnataka,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Kerala,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Lakshadweep,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Madhya Pradesh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Maharashtra,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Manipur,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Meghalaya,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Mizoram,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Nagaland,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Odisha,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Puducherry,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Punjab,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Rajasthan,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Sikkim,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Tamil Nadu,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Telangana,తెలుగు సినిమా,10,3,Excel,Movies,2026-11-30
+Tripura,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Uttar Pradesh,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Uttarakhand,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+West Bengal,తెలుగు సినిమా,0,3,Excel,Movies,2026-11-30
+Andaman and Nicobar Islands,digital marketing,6,3,Excel,Business & Startups,2026-11-30
+Andhra Pradesh,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Arunachal Pradesh,digital marketing,4,3,Excel,Business & Startups,2026-11-30
+Assam,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Bihar,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+Chandigarh,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+Chhattisgarh,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Dadra and Nagar Haveli,digital marketing,5,3,Excel,Business & Startups,2026-11-30
+Daman and Diu,digital marketing,6,3,Excel,Business & Startups,2026-11-30
+Delhi,digital marketing,11,3,Excel,Business & Startups,2026-11-30
+Goa,digital marketing,8,3,Excel,Business & Startups,2026-11-30
+Gujarat,digital marketing,9,3,Excel,Business & Startups,2026-11-30
+Haryana,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+Himachal Pradesh,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Jammu & Kashmir,digital marketing,6,3,Excel,Business & Startups,2026-11-30
+Jharkhand,digital marketing,8,3,Excel,Business & Startups,2026-11-30
+Karnataka,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Kerala,digital marketing,16,3,Excel,Business & Startups,2026-11-30
+Lakshadweep,digital marketing,0,3,Excel,Business & Startups,2026-11-30
+Madhya Pradesh,digital marketing,9,3,Excel,Business & Startups,2026-11-30
+Maharashtra,digital marketing,8,3,Excel,Business & Startups,2026-11-30
+Manipur,digital marketing,6,3,Excel,Business & Startups,2026-11-30
+Meghalaya,digital marketing,5,3,Excel,Business & Startups,2026-11-30
+Mizoram,digital marketing,3,3,Excel,Business & Startups,2026-11-30
+Nagaland,digital marketing,7,3,Excel,Business & Startups,2026-11-30
+Odisha,digital marketing,5,3,Excel,Business & Startups,2026-11-30
+Puducherry,digital marketing,9,3,Excel,Business & Startups,2026-11-30
+Punjab,digital marketing,12,3,Excel,Business & Startups,2026-11-30
+Rajasthan,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+Sikkim,digital marketing,5,3,Excel,Business & Startups,2026-11-30
+Tamil Nadu,digital marketing,9,3,Excel,Business & Startups,2026-11-30
+Telangana,digital marketing,8,3,Excel,Business & Startups,2026-11-30
+Tripura,digital marketing,5,3,Excel,Business & Startups,2026-11-30
+Uttar Pradesh,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+Uttarakhand,digital marketing,10,3,Excel,Business & Startups,2026-11-30
+West Bengal,digital marketing,6,3,Excel,Business & Startups,2026-11-30
+Andaman and Nicobar Islands,Excel,85,3,Excel,Education,2026-11-30
+Andhra Pradesh,Excel,76,3,Excel,Education,2026-11-30
+Arunachal Pradesh,Excel,93,3,Excel,Education,2026-11-30
+Assam,Excel,88,3,Excel,Education,2026-11-30
+Bihar,Excel,88,3,Excel,Education,2026-11-30
+Chandigarh,Excel,88,3,Excel,Education,2026-11-30
+Chhattisgarh,Excel,90,3,Excel,Education,2026-11-30
+Dadra and Nagar Haveli,Excel,92,3,Excel,Education,2026-11-30
+Daman and Diu,Excel,92,3,Excel,Education,2026-11-30
+Delhi,Excel,86,3,Excel,Education,2026-11-30
+Goa,Excel,87,3,Excel,Education,2026-11-30
+Gujarat,Excel,88,3,Excel,Education,2026-11-30
+Haryana,Excel,87,3,Excel,Education,2026-11-30
+Himachal Pradesh,Excel,91,3,Excel,Education,2026-11-30
+Jammu & Kashmir,Excel,92,3,Excel,Education,2026-11-30
+Jharkhand,Excel,89,3,Excel,Education,2026-11-30
+Karnataka,Excel,89,3,Excel,Education,2026-11-30
+Kerala,Excel,81,3,Excel,Education,2026-11-30
+Lakshadweep,Excel,0,3,Excel,Education,2026-11-30
+Madhya Pradesh,Excel,89,3,Excel,Education,2026-11-30
+Maharashtra,Excel,89,3,Excel,Education,2026-11-30
+Manipur,Excel,87,3,Excel,Education,2026-11-30
+Meghalaya,Excel,88,3,Excel,Education,2026-11-30
+Mizoram,Excel,92,3,Excel,Education,2026-11-30
+Nagaland,Excel,85,3,Excel,Education,2026-11-30
+Odisha,Excel,93,3,Excel,Education,2026-11-30
+Puducherry,Excel,87,3,Excel,Education,2026-11-30
+Punjab,Excel,85,3,Excel,Education,2026-11-30
+Rajasthan,Excel,87,3,Excel,Education,2026-11-30
+Sikkim,Excel,88,3,Excel,Education,2026-11-30
+Tamil Nadu,Excel,89,3,Excel,Education,2026-11-30
+Telangana,Excel,79,3,Excel,Education,2026-11-30
+Tripura,Excel,84,3,Excel,Education,2026-11-30
+Uttar Pradesh,Excel,87,3,Excel,Education,2026-11-30
+Uttarakhand,Excel,87,3,Excel,Education,2026-11-30
+West Bengal,Excel,68,3,Excel,Education,2026-11-30
+Andaman and Nicobar Islands,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Andhra Pradesh,mobile review Telugu,40,5,bike review,Tech,2026-11-30
+Arunachal Pradesh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Assam,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Bihar,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Chandigarh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Chhattisgarh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Dadra and Nagar Haveli,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Daman and Diu,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Delhi,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Goa,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Gujarat,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Haryana,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Himachal Pradesh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Jammu & Kashmir,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Jharkhand,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Karnataka,mobile review Telugu,4,5,bike review,Tech,2026-11-30
+Kerala,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Lakshadweep,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Madhya Pradesh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Maharashtra,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Manipur,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Meghalaya,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Mizoram,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Nagaland,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Odisha,mobile review Telugu,2,5,bike review,Tech,2026-11-30
+Puducherry,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Punjab,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Rajasthan,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Sikkim,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Tamil Nadu,mobile review Telugu,1,5,bike review,Tech,2026-11-30
+Telangana,mobile review Telugu,35,5,bike review,Tech,2026-11-30
+Tripura,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Uttar Pradesh,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Uttarakhand,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+West Bengal,mobile review Telugu,0,5,bike review,Tech,2026-11-30
+Andaman and Nicobar Islands,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Andhra Pradesh,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Arunachal Pradesh,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Assam,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Bihar,शेयर बाजार,5,5,bike review,Finance,2026-11-30
+Chandigarh,शेयर बाजार,3,5,bike review,Finance,2026-11-30
+Chhattisgarh,शेयर बाजार,7,5,bike review,Finance,2026-11-30
+Dadra and Nagar Haveli,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Daman and Diu,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Delhi,शेयर बाजार,4,5,bike review,Finance,2026-11-30
+Goa,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Gujarat,शेयर बाजार,6,5,bike review,Finance,2026-11-30
+Haryana,शेयर बाजार,5,5,bike review,Finance,2026-11-30
+Himachal Pradesh,शेयर बाजार,2,5,bike review,Finance,2026-11-30
+Jammu & Kashmir,शेयर बाजार,1,5,bike review,Finance,2026-11-30
+Jharkhand,शेयर बाजार,3,5,bike review,Finance,2026-11-30
+Karnataka,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Kerala,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Lakshadweep,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Madhya Pradesh,शेयर बाजार,10,5,bike review,Finance,2026-11-30
+Maharashtra,शेयर बाजार,3,5,bike review,Finance,2026-11-30
+Manipur,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Meghalaya,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Mizoram,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Nagaland,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Odisha,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Puducherry,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Punjab,शेयर बाजार,2,5,bike review,Finance,2026-11-30
+Rajasthan,शेयर बाजार,16,5,bike review,Finance,2026-11-30
+Sikkim,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Tamil Nadu,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Telangana,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Tripura,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Uttar Pradesh,शेयर बाजार,7,5,bike review,Finance,2026-11-30
+Uttarakhand,शेयर बाजार,4,5,bike review,Finance,2026-11-30
+West Bengal,शेयर बाजार,0,5,bike review,Finance,2026-11-30
+Andaman and Nicobar Islands,share market Bengali,0,5,bike review,Finance,2026-11-30
+Andhra Pradesh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Arunachal Pradesh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Assam,share market Bengali,3,5,bike review,Finance,2026-11-30
+Bihar,share market Bengali,0,5,bike review,Finance,2026-11-30
+Chandigarh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Chhattisgarh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Dadra and Nagar Haveli,share market Bengali,0,5,bike review,Finance,2026-11-30
+Daman and Diu,share market Bengali,0,5,bike review,Finance,2026-11-30
+Delhi,share market Bengali,0,5,bike review,Finance,2026-11-30
+Goa,share market Bengali,0,5,bike review,Finance,2026-11-30
+Gujarat,share market Bengali,0,5,bike review,Finance,2026-11-30
+Haryana,share market Bengali,0,5,bike review,Finance,2026-11-30
+Himachal Pradesh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Jammu & Kashmir,share market Bengali,1,5,bike review,Finance,2026-11-30
+Jharkhand,share market Bengali,1,5,bike review,Finance,2026-11-30
+Karnataka,share market Bengali,0,5,bike review,Finance,2026-11-30
+Kerala,share market Bengali,0,5,bike review,Finance,2026-11-30
+Lakshadweep,share market Bengali,0,5,bike review,Finance,2026-11-30
+Madhya Pradesh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Maharashtra,share market Bengali,0,5,bike review,Finance,2026-11-30
+Manipur,share market Bengali,2,5,bike review,Finance,2026-11-30
+Meghalaya,share market Bengali,0,5,bike review,Finance,2026-11-30
+Mizoram,share market Bengali,0,5,bike review,Finance,2026-11-30
+Nagaland,share market Bengali,0,5,bike review,Finance,2026-11-30
+Odisha,share market Bengali,1,5,bike review,Finance,2026-11-30
+Puducherry,share market Bengali,0,5,bike review,Finance,2026-11-30
+Punjab,share market Bengali,0,5,bike review,Finance,2026-11-30
+Rajasthan,share market Bengali,0,5,bike review,Finance,2026-11-30
+Sikkim,share market Bengali,0,5,bike review,Finance,2026-11-30
+Tamil Nadu,share market Bengali,0,5,bike review,Finance,2026-11-30
+Telangana,share market Bengali,0,5,bike review,Finance,2026-11-30
+Tripura,share market Bengali,4,5,bike review,Finance,2026-11-30
+Uttar Pradesh,share market Bengali,0,5,bike review,Finance,2026-11-30
+Uttarakhand,share market Bengali,0,5,bike review,Finance,2026-11-30
+West Bengal,share market Bengali,20,5,bike review,Finance,2026-11-30
+Andaman and Nicobar Islands,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Andhra Pradesh,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Arunachal Pradesh,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Assam,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Bihar,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Chandigarh,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Chhattisgarh,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Dadra and Nagar Haveli,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Daman and Diu,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Delhi,UPSC Malayalam,2,5,bike review,Education,2026-11-30
+Goa,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Gujarat,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Haryana,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Himachal Pradesh,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Jammu & Kashmir,UPSC Malayalam,2,5,bike review,Education,2026-11-30
+Jharkhand,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Karnataka,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Kerala,UPSC Malayalam,37,5,bike review,Education,2026-11-30
+Lakshadweep,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Madhya Pradesh,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Maharashtra,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Manipur,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Meghalaya,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Mizoram,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Nagaland,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Odisha,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Puducherry,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Punjab,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Rajasthan,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Sikkim,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Tamil Nadu,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Telangana,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Tripura,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Uttar Pradesh,UPSC Malayalam,1,5,bike review,Education,2026-11-30
+Uttarakhand,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+West Bengal,UPSC Malayalam,0,5,bike review,Education,2026-11-30
+Andaman and Nicobar Islands,bike review,100,5,bike review,Automobiles,2026-11-30
+Andhra Pradesh,bike review,60,5,bike review,Automobiles,2026-11-30
+Arunachal Pradesh,bike review,100,5,bike review,Automobiles,2026-11-30
+Assam,bike review,97,5,bike review,Automobiles,2026-11-30
+Bihar,bike review,95,5,bike review,Automobiles,2026-11-30
+Chandigarh,bike review,97,5,bike review,Automobiles,2026-11-30
+Chhattisgarh,bike review,93,5,bike review,Automobiles,2026-11-30
+Dadra and Nagar Haveli,bike review,100,5,bike review,Automobiles,2026-11-30
+Daman and Diu,bike review,100,5,bike review,Automobiles,2026-11-30
+Delhi,bike review,94,5,bike review,Automobiles,2026-11-30
+Goa,bike review,100,5,bike review,Automobiles,2026-11-30
+Gujarat,bike review,94,5,bike review,Automobiles,2026-11-30
+Haryana,bike review,94,5,bike review,Automobiles,2026-11-30
+Himachal Pradesh,bike review,97,5,bike review,Automobiles,2026-11-30
+Jammu & Kashmir,bike review,96,5,bike review,Automobiles,2026-11-30
+Jharkhand,bike review,96,5,bike review,Automobiles,2026-11-30
+Karnataka,bike review,95,5,bike review,Automobiles,2026-11-30
+Kerala,bike review,63,5,bike review,Automobiles,2026-11-30
+Lakshadweep,bike review,0,5,bike review,Automobiles,2026-11-30
+Madhya Pradesh,bike review,89,5,bike review,Automobiles,2026-11-30
+Maharashtra,bike review,96,5,bike review,Automobiles,2026-11-30
+Manipur,bike review,98,5,bike review,Automobiles,2026-11-30
+Meghalaya,bike review,100,5,bike review,Automobiles,2026-11-30
+Mizoram,bike review,100,5,bike review,Automobiles,2026-11-30
+Nagaland,bike review,100,5,bike review,Automobiles,2026-11-30
+Odisha,bike review,97,5,bike review,Automobiles,2026-11-30
+Puducherry,bike review,100,5,bike review,Automobiles,2026-11-30
+Punjab,bike review,97,5,bike review,Automobiles,2026-11-30
+Rajasthan,bike review,84,5,bike review,Automobiles,2026-11-30
+Sikkim,bike review,100,5,bike review,Automobiles,2026-11-30
+Tamil Nadu,bike review,99,5,bike review,Automobiles,2026-11-30
+Telangana,bike review,65,5,bike review,Automobiles,2026-11-30
+Tripura,bike review,96,5,bike review,Automobiles,2026-11-30
+Uttar Pradesh,bike review,92,5,bike review,Automobiles,2026-11-30
+Uttarakhand,bike review,96,5,bike review,Automobiles,2026-11-30
+West Bengal,bike review,80,5,bike review,Automobiles,2026-11-30

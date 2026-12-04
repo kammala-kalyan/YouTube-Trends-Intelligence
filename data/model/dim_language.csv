@@ -7,6 +7,7 @@ ar,AR,False
 as,Assamese,True
 ase,ASE,False
 ay,AY,False
+az,AZ,False
 be,BE,False
 bg,BG,False
 bgc,BGC,False
@@ -54,6 +55,7 @@ nl,NL,False
 or,Odia,True
 pa,Punjabi,True
 pl,PL,False
+ps,PS,False
 pt,PT,False
 ro,RO,False
 ru,RU,False

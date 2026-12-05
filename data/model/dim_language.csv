@@ -17,10 +17,10 @@ bn,Bengali,True
 br,BR,False
 brx,BRX,False
 ca,CA,False
-da,DA,False
 de,DE,False
 el,EL,False
 en,English,False
+eo,EO,False
 es,ES,False
 eu,EU,False
 fa,FA,False
@@ -38,6 +38,7 @@ is,IS,False
 it,IT,False
 iw,IW,False
 ja,JA,False
+km,KM,False
 kn,Kannada,True
 ko,KO,False
 kok,KOK,False

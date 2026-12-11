@@ -12,6 +12,7 @@ be,BE,False
 bg,BG,False
 bgc,BGC,False
 bh,Bhojpuri,True
+bi,BI,False
 bm,BM,False
 bn,Bengali,True
 br,BR,False
@@ -40,6 +41,7 @@ is,IS,False
 it,IT,False
 iw,IW,False
 ja,JA,False
+kl,KL,False
 km,KM,False
 kn,Kannada,True
 ko,KO,False
@@ -55,6 +57,7 @@ mt,MT,False
 mxp,MXP,False
 ne,Nepali,True
 nl,NL,False
+no,NO,False
 or,Odia,True
 pa,Punjabi,True
 pl,PL,False

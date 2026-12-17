@@ -18,8 +18,10 @@ bm,BM,False
 bn,Bengali,True
 br,BR,False
 brx,BRX,False
+bs,BS,False
 ca,CA,False
 chr,CHR,False
+cop,COP,False
 da,DA,False
 de,DE,False
 el,EL,False

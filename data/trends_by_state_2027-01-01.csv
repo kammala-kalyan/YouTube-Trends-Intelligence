@@ -1,0 +1,1045 @@
+state,keyword,interest,batch_id,anchor_used,category,snapshot_date
+Andaman and Nicobar Islands,Samsung,25,0,cricket,Tech,2027-01-01
+Andhra Pradesh,Samsung,28,0,cricket,Tech,2027-01-01
+Arunachal Pradesh,Samsung,31,0,cricket,Tech,2027-01-01
+Assam,Samsung,29,0,cricket,Tech,2027-01-01
+Bihar,Samsung,28,0,cricket,Tech,2027-01-01
+Chandigarh,Samsung,30,0,cricket,Tech,2027-01-01
+Chhattisgarh,Samsung,25,0,cricket,Tech,2027-01-01
+Dadra and Nagar Haveli,Samsung,21,0,cricket,Tech,2027-01-01
+Daman and Diu,Samsung,22,0,cricket,Tech,2027-01-01
+Delhi,Samsung,25,0,cricket,Tech,2027-01-01
+Goa,Samsung,27,0,cricket,Tech,2027-01-01
+Gujarat,Samsung,27,0,cricket,Tech,2027-01-01
+Haryana,Samsung,27,0,cricket,Tech,2027-01-01
+Himachal Pradesh,Samsung,27,0,cricket,Tech,2027-01-01
+Jammu & Kashmir,Samsung,24,0,cricket,Tech,2027-01-01
+Jharkhand,Samsung,25,0,cricket,Tech,2027-01-01
+Karnataka,Samsung,29,0,cricket,Tech,2027-01-01
+Kerala,Samsung,41,0,cricket,Tech,2027-01-01
+Lakshadweep,Samsung,0,0,cricket,Tech,2027-01-01
+Madhya Pradesh,Samsung,26,0,cricket,Tech,2027-01-01
+Maharashtra,Samsung,24,0,cricket,Tech,2027-01-01
+Manipur,Samsung,30,0,cricket,Tech,2027-01-01
+Meghalaya,Samsung,31,0,cricket,Tech,2027-01-01
+Mizoram,Samsung,30,0,cricket,Tech,2027-01-01
+Nagaland,Samsung,30,0,cricket,Tech,2027-01-01
+Odisha,Samsung,24,0,cricket,Tech,2027-01-01
+Puducherry,Samsung,31,0,cricket,Tech,2027-01-01
+Punjab,Samsung,27,0,cricket,Tech,2027-01-01
+Rajasthan,Samsung,23,0,cricket,Tech,2027-01-01
+Sikkim,Samsung,32,0,cricket,Tech,2027-01-01
+Tamil Nadu,Samsung,36,0,cricket,Tech,2027-01-01
+Telangana,Samsung,28,0,cricket,Tech,2027-01-01
+Tripura,Samsung,30,0,cricket,Tech,2027-01-01
+Uttar Pradesh,Samsung,28,0,cricket,Tech,2027-01-01
+Uttarakhand,Samsung,26,0,cricket,Tech,2027-01-01
+West Bengal,Samsung,29,0,cricket,Tech,2027-01-01
+Andaman and Nicobar Islands,UPI,3,0,cricket,Finance,2027-01-01
+Andhra Pradesh,UPI,3,0,cricket,Finance,2027-01-01
+Arunachal Pradesh,UPI,3,0,cricket,Finance,2027-01-01
+Assam,UPI,5,0,cricket,Finance,2027-01-01
+Bihar,UPI,5,0,cricket,Finance,2027-01-01
+Chandigarh,UPI,3,0,cricket,Finance,2027-01-01
+Chhattisgarh,UPI,4,0,cricket,Finance,2027-01-01
+Dadra and Nagar Haveli,UPI,2,0,cricket,Finance,2027-01-01
+Daman and Diu,UPI,3,0,cricket,Finance,2027-01-01
+Delhi,UPI,4,0,cricket,Finance,2027-01-01
+Goa,UPI,2,0,cricket,Finance,2027-01-01
+Gujarat,UPI,3,0,cricket,Finance,2027-01-01
+Haryana,UPI,3,0,cricket,Finance,2027-01-01
+Himachal Pradesh,UPI,4,0,cricket,Finance,2027-01-01
+Jammu & Kashmir,UPI,3,0,cricket,Finance,2027-01-01
+Jharkhand,UPI,4,0,cricket,Finance,2027-01-01
+Karnataka,UPI,3,0,cricket,Finance,2027-01-01
+Kerala,UPI,4,0,cricket,Finance,2027-01-01
+Lakshadweep,UPI,0,0,cricket,Finance,2027-01-01
+Madhya Pradesh,UPI,4,0,cricket,Finance,2027-01-01
+Maharashtra,UPI,2,0,cricket,Finance,2027-01-01
+Manipur,UPI,3,0,cricket,Finance,2027-01-01
+Meghalaya,UPI,3,0,cricket,Finance,2027-01-01
+Mizoram,UPI,2,0,cricket,Finance,2027-01-01
+Nagaland,UPI,3,0,cricket,Finance,2027-01-01
+Odisha,UPI,4,0,cricket,Finance,2027-01-01
+Puducherry,UPI,2,0,cricket,Finance,2027-01-01
+Punjab,UPI,3,0,cricket,Finance,2027-01-01
+Rajasthan,UPI,4,0,cricket,Finance,2027-01-01
+Sikkim,UPI,5,0,cricket,Finance,2027-01-01
+Tamil Nadu,UPI,3,0,cricket,Finance,2027-01-01
+Telangana,UPI,3,0,cricket,Finance,2027-01-01
+Tripura,UPI,4,0,cricket,Finance,2027-01-01
+Uttar Pradesh,UPI,4,0,cricket,Finance,2027-01-01
+Uttarakhand,UPI,3,0,cricket,Finance,2027-01-01
+West Bengal,UPI,4,0,cricket,Finance,2027-01-01
+Andaman and Nicobar Islands,JEE,7,0,cricket,Education,2027-01-01
+Andhra Pradesh,JEE,16,0,cricket,Education,2027-01-01
+Arunachal Pradesh,JEE,6,0,cricket,Education,2027-01-01
+Assam,JEE,7,0,cricket,Education,2027-01-01
+Bihar,JEE,16,0,cricket,Education,2027-01-01
+Chandigarh,JEE,13,0,cricket,Education,2027-01-01
+Chhattisgarh,JEE,17,0,cricket,Education,2027-01-01
+Dadra and Nagar Haveli,JEE,14,0,cricket,Education,2027-01-01
+Daman and Diu,JEE,10,0,cricket,Education,2027-01-01
+Delhi,JEE,18,0,cricket,Education,2027-01-01
+Goa,JEE,8,0,cricket,Education,2027-01-01
+Gujarat,JEE,7,0,cricket,Education,2027-01-01
+Haryana,JEE,16,0,cricket,Education,2027-01-01
+Himachal Pradesh,JEE,15,0,cricket,Education,2027-01-01
+Jammu & Kashmir,JEE,9,0,cricket,Education,2027-01-01
+Jharkhand,JEE,22,0,cricket,Education,2027-01-01
+Karnataka,JEE,9,0,cricket,Education,2027-01-01
+Kerala,JEE,8,0,cricket,Education,2027-01-01
+Lakshadweep,JEE,0,0,cricket,Education,2027-01-01
+Madhya Pradesh,JEE,14,0,cricket,Education,2027-01-01
+Maharashtra,JEE,12,0,cricket,Education,2027-01-01
+Manipur,JEE,6,0,cricket,Education,2027-01-01
+Meghalaya,JEE,5,0,cricket,Education,2027-01-01
+Mizoram,JEE,4,0,cricket,Education,2027-01-01
+Nagaland,JEE,5,0,cricket,Education,2027-01-01
+Odisha,JEE,8,0,cricket,Education,2027-01-01
+Puducherry,JEE,12,0,cricket,Education,2027-01-01
+Punjab,JEE,13,0,cricket,Education,2027-01-01
+Rajasthan,JEE,19,0,cricket,Education,2027-01-01
+Sikkim,JEE,9,0,cricket,Education,2027-01-01
+Tamil Nadu,JEE,7,0,cricket,Education,2027-01-01
+Telangana,JEE,13,0,cricket,Education,2027-01-01
+Tripura,JEE,5,0,cricket,Education,2027-01-01
+Uttar Pradesh,JEE,15,0,cricket,Education,2027-01-01
+Uttarakhand,JEE,17,0,cricket,Education,2027-01-01
+West Bengal,JEE,9,0,cricket,Education,2027-01-01
+Andaman and Nicobar Islands,BGMI,30,0,cricket,Gaming,2027-01-01
+Andhra Pradesh,BGMI,9,0,cricket,Gaming,2027-01-01
+Arunachal Pradesh,BGMI,42,0,cricket,Gaming,2027-01-01
+Assam,BGMI,23,0,cricket,Gaming,2027-01-01
+Bihar,BGMI,13,0,cricket,Gaming,2027-01-01
+Chandigarh,BGMI,21,0,cricket,Gaming,2027-01-01
+Chhattisgarh,BGMI,17,0,cricket,Gaming,2027-01-01
+Dadra and Nagar Haveli,BGMI,23,0,cricket,Gaming,2027-01-01
+Daman and Diu,BGMI,24,0,cricket,Gaming,2027-01-01
+Delhi,BGMI,21,0,cricket,Gaming,2027-01-01
+Goa,BGMI,19,0,cricket,Gaming,2027-01-01
+Gujarat,BGMI,20,0,cricket,Gaming,2027-01-01
+Haryana,BGMI,19,0,cricket,Gaming,2027-01-01
+Himachal Pradesh,BGMI,18,0,cricket,Gaming,2027-01-01
+Jammu & Kashmir,BGMI,18,0,cricket,Gaming,2027-01-01
+Jharkhand,BGMI,17,0,cricket,Gaming,2027-01-01
+Karnataka,BGMI,14,0,cricket,Gaming,2027-01-01
+Kerala,BGMI,17,0,cricket,Gaming,2027-01-01
+Lakshadweep,BGMI,100,0,cricket,Gaming,2027-01-01
+Madhya Pradesh,BGMI,15,0,cricket,Gaming,2027-01-01
+Maharashtra,BGMI,19,0,cricket,Gaming,2027-01-01
+Manipur,BGMI,41,0,cricket,Gaming,2027-01-01
+Meghalaya,BGMI,37,0,cricket,Gaming,2027-01-01
+Mizoram,BGMI,54,0,cricket,Gaming,2027-01-01
+Nagaland,BGMI,38,0,cricket,Gaming,2027-01-01
+Odisha,BGMI,13,0,cricket,Gaming,2027-01-01
+Puducherry,BGMI,16,0,cricket,Gaming,2027-01-01
+Punjab,BGMI,20,0,cricket,Gaming,2027-01-01
+Rajasthan,BGMI,17,0,cricket,Gaming,2027-01-01
+Sikkim,BGMI,26,0,cricket,Gaming,2027-01-01
+Tamil Nadu,BGMI,12,0,cricket,Gaming,2027-01-01
+Telangana,BGMI,12,0,cricket,Gaming,2027-01-01
+Tripura,BGMI,36,0,cricket,Gaming,2027-01-01
+Uttar Pradesh,BGMI,16,0,cricket,Gaming,2027-01-01
+Uttarakhand,BGMI,23,0,cricket,Gaming,2027-01-01
+West Bengal,BGMI,17,0,cricket,Gaming,2027-01-01
+Andaman and Nicobar Islands,cricket,35,0,cricket,Anchor,2027-01-01
+Andhra Pradesh,cricket,44,0,cricket,Anchor,2027-01-01
+Arunachal Pradesh,cricket,18,0,cricket,Anchor,2027-01-01
+Assam,cricket,36,0,cricket,Anchor,2027-01-01
+Bihar,cricket,38,0,cricket,Anchor,2027-01-01
+Chandigarh,cricket,33,0,cricket,Anchor,2027-01-01
+Chhattisgarh,cricket,37,0,cricket,Anchor,2027-01-01
+Dadra and Nagar Haveli,cricket,40,0,cricket,Anchor,2027-01-01
+Daman and Diu,cricket,41,0,cricket,Anchor,2027-01-01
+Delhi,cricket,32,0,cricket,Anchor,2027-01-01
+Goa,cricket,44,0,cricket,Anchor,2027-01-01
+Gujarat,cricket,43,0,cricket,Anchor,2027-01-01
+Haryana,cricket,35,0,cricket,Anchor,2027-01-01
+Himachal Pradesh,cricket,36,0,cricket,Anchor,2027-01-01
+Jammu & Kashmir,cricket,46,0,cricket,Anchor,2027-01-01
+Jharkhand,cricket,32,0,cricket,Anchor,2027-01-01
+Karnataka,cricket,45,0,cricket,Anchor,2027-01-01
+Kerala,cricket,30,0,cricket,Anchor,2027-01-01
+Lakshadweep,cricket,0,0,cricket,Anchor,2027-01-01
+Madhya Pradesh,cricket,41,0,cricket,Anchor,2027-01-01
+Maharashtra,cricket,43,0,cricket,Anchor,2027-01-01
+Manipur,cricket,20,0,cricket,Anchor,2027-01-01
+Meghalaya,cricket,24,0,cricket,Anchor,2027-01-01
+Mizoram,cricket,10,0,cricket,Anchor,2027-01-01
+Nagaland,cricket,24,0,cricket,Anchor,2027-01-01
+Odisha,cricket,51,0,cricket,Anchor,2027-01-01
+Puducherry,cricket,39,0,cricket,Anchor,2027-01-01
+Punjab,cricket,37,0,cricket,Anchor,2027-01-01
+Rajasthan,cricket,37,0,cricket,Anchor,2027-01-01
+Sikkim,cricket,28,0,cricket,Anchor,2027-01-01
+Tamil Nadu,cricket,42,0,cricket,Anchor,2027-01-01
+Telangana,cricket,44,0,cricket,Anchor,2027-01-01
+Tripura,cricket,25,0,cricket,Anchor,2027-01-01
+Uttar Pradesh,cricket,37,0,cricket,Anchor,2027-01-01
+Uttarakhand,cricket,31,0,cricket,Anchor,2027-01-01
+West Bengal,cricket,41,0,cricket,Anchor,2027-01-01
+Andaman and Nicobar Islands,Kashmir,6,1,cricket,Travel,2027-01-01
+Andhra Pradesh,Kashmir,5,1,cricket,Travel,2027-01-01
+Arunachal Pradesh,Kashmir,8,1,cricket,Travel,2027-01-01
+Assam,Kashmir,6,1,cricket,Travel,2027-01-01
+Bihar,Kashmir,4,1,cricket,Travel,2027-01-01
+Chandigarh,Kashmir,7,1,cricket,Travel,2027-01-01
+Chhattisgarh,Kashmir,4,1,cricket,Travel,2027-01-01
+Dadra and Nagar Haveli,Kashmir,4,1,cricket,Travel,2027-01-01
+Daman and Diu,Kashmir,4,1,cricket,Travel,2027-01-01
+Delhi,Kashmir,6,1,cricket,Travel,2027-01-01
+Goa,Kashmir,4,1,cricket,Travel,2027-01-01
+Gujarat,Kashmir,4,1,cricket,Travel,2027-01-01
+Haryana,Kashmir,6,1,cricket,Travel,2027-01-01
+Himachal Pradesh,Kashmir,7,1,cricket,Travel,2027-01-01
+Jammu & Kashmir,Kashmir,63,1,cricket,Travel,2027-01-01
+Jharkhand,Kashmir,5,1,cricket,Travel,2027-01-01
+Karnataka,Kashmir,6,1,cricket,Travel,2027-01-01
+Kerala,Kashmir,9,1,cricket,Travel,2027-01-01
+Lakshadweep,Kashmir,0,1,cricket,Travel,2027-01-01
+Madhya Pradesh,Kashmir,4,1,cricket,Travel,2027-01-01
+Maharashtra,Kashmir,4,1,cricket,Travel,2027-01-01
+Manipur,Kashmir,5,1,cricket,Travel,2027-01-01
+Meghalaya,Kashmir,6,1,cricket,Travel,2027-01-01
+Mizoram,Kashmir,8,1,cricket,Travel,2027-01-01
+Nagaland,Kashmir,5,1,cricket,Travel,2027-01-01
+Odisha,Kashmir,2,1,cricket,Travel,2027-01-01
+Puducherry,Kashmir,6,1,cricket,Travel,2027-01-01
+Punjab,Kashmir,7,1,cricket,Travel,2027-01-01
+Rajasthan,Kashmir,5,1,cricket,Travel,2027-01-01
+Sikkim,Kashmir,6,1,cricket,Travel,2027-01-01
+Tamil Nadu,Kashmir,5,1,cricket,Travel,2027-01-01
+Telangana,Kashmir,5,1,cricket,Travel,2027-01-01
+Tripura,Kashmir,7,1,cricket,Travel,2027-01-01
+Uttar Pradesh,Kashmir,6,1,cricket,Travel,2027-01-01
+Uttarakhand,Kashmir,7,1,cricket,Travel,2027-01-01
+West Bengal,Kashmir,6,1,cricket,Travel,2027-01-01
+Andaman and Nicobar Islands,lofi,23,1,cricket,Music,2027-01-01
+Andhra Pradesh,lofi,6,1,cricket,Music,2027-01-01
+Arunachal Pradesh,lofi,14,1,cricket,Music,2027-01-01
+Assam,lofi,18,1,cricket,Music,2027-01-01
+Bihar,lofi,23,1,cricket,Music,2027-01-01
+Chandigarh,lofi,16,1,cricket,Music,2027-01-01
+Chhattisgarh,lofi,22,1,cricket,Music,2027-01-01
+Dadra and Nagar Haveli,lofi,17,1,cricket,Music,2027-01-01
+Daman and Diu,lofi,16,1,cricket,Music,2027-01-01
+Delhi,lofi,21,1,cricket,Music,2027-01-01
+Goa,lofi,14,1,cricket,Music,2027-01-01
+Gujarat,lofi,24,1,cricket,Music,2027-01-01
+Haryana,lofi,18,1,cricket,Music,2027-01-01
+Himachal Pradesh,lofi,22,1,cricket,Music,2027-01-01
+Jammu & Kashmir,lofi,7,1,cricket,Music,2027-01-01
+Jharkhand,lofi,22,1,cricket,Music,2027-01-01
+Karnataka,lofi,14,1,cricket,Music,2027-01-01
+Kerala,lofi,24,1,cricket,Music,2027-01-01
+Lakshadweep,lofi,0,1,cricket,Music,2027-01-01
+Madhya Pradesh,lofi,26,1,cricket,Music,2027-01-01
+Maharashtra,lofi,19,1,cricket,Music,2027-01-01
+Manipur,lofi,24,1,cricket,Music,2027-01-01
+Meghalaya,lofi,17,1,cricket,Music,2027-01-01
+Mizoram,lofi,27,1,cricket,Music,2027-01-01
+Nagaland,lofi,16,1,cricket,Music,2027-01-01
+Odisha,lofi,14,1,cricket,Music,2027-01-01
+Puducherry,lofi,6,1,cricket,Music,2027-01-01
+Punjab,lofi,15,1,cricket,Music,2027-01-01
+Rajasthan,lofi,24,1,cricket,Music,2027-01-01
+Sikkim,lofi,16,1,cricket,Music,2027-01-01
+Tamil Nadu,lofi,6,1,cricket,Music,2027-01-01
+Telangana,lofi,11,1,cricket,Music,2027-01-01
+Tripura,lofi,18,1,cricket,Music,2027-01-01
+Uttar Pradesh,lofi,21,1,cricket,Music,2027-01-01
+Uttarakhand,lofi,21,1,cricket,Music,2027-01-01
+West Bengal,lofi,26,1,cricket,Music,2027-01-01
+Andaman and Nicobar Islands,South movie Hindi dubbed,20,1,cricket,Movies,2027-01-01
+Andhra Pradesh,South movie Hindi dubbed,4,1,cricket,Movies,2027-01-01
+Arunachal Pradesh,South movie Hindi dubbed,41,1,cricket,Movies,2027-01-01
+Assam,South movie Hindi dubbed,32,1,cricket,Movies,2027-01-01
+Bihar,South movie Hindi dubbed,33,1,cricket,Movies,2027-01-01
+Chandigarh,South movie Hindi dubbed,26,1,cricket,Movies,2027-01-01
+Chhattisgarh,South movie Hindi dubbed,33,1,cricket,Movies,2027-01-01
+Dadra and Nagar Haveli,South movie Hindi dubbed,35,1,cricket,Movies,2027-01-01
+Daman and Diu,South movie Hindi dubbed,31,1,cricket,Movies,2027-01-01
+Delhi,South movie Hindi dubbed,31,1,cricket,Movies,2027-01-01
+Goa,South movie Hindi dubbed,26,1,cricket,Movies,2027-01-01
+Gujarat,South movie Hindi dubbed,26,1,cricket,Movies,2027-01-01
+Haryana,South movie Hindi dubbed,28,1,cricket,Movies,2027-01-01
+Himachal Pradesh,South movie Hindi dubbed,27,1,cricket,Movies,2027-01-01
+Jammu & Kashmir,South movie Hindi dubbed,7,1,cricket,Movies,2027-01-01
+Jharkhand,South movie Hindi dubbed,35,1,cricket,Movies,2027-01-01
+Karnataka,South movie Hindi dubbed,12,1,cricket,Movies,2027-01-01
+Kerala,South movie Hindi dubbed,7,1,cricket,Movies,2027-01-01
+Lakshadweep,South movie Hindi dubbed,0,1,cricket,Movies,2027-01-01
+Madhya Pradesh,South movie Hindi dubbed,28,1,cricket,Movies,2027-01-01
+Maharashtra,South movie Hindi dubbed,29,1,cricket,Movies,2027-01-01
+Manipur,South movie Hindi dubbed,49,1,cricket,Movies,2027-01-01
+Meghalaya,South movie Hindi dubbed,40,1,cricket,Movies,2027-01-01
+Mizoram,South movie Hindi dubbed,28,1,cricket,Movies,2027-01-01
+Nagaland,South movie Hindi dubbed,42,1,cricket,Movies,2027-01-01
+Odisha,South movie Hindi dubbed,35,1,cricket,Movies,2027-01-01
+Puducherry,South movie Hindi dubbed,4,1,cricket,Movies,2027-01-01
+Punjab,South movie Hindi dubbed,25,1,cricket,Movies,2027-01-01
+Rajasthan,South movie Hindi dubbed,25,1,cricket,Movies,2027-01-01
+Sikkim,South movie Hindi dubbed,46,1,cricket,Movies,2027-01-01
+Tamil Nadu,South movie Hindi dubbed,8,1,cricket,Movies,2027-01-01
+Telangana,South movie Hindi dubbed,10,1,cricket,Movies,2027-01-01
+Tripura,South movie Hindi dubbed,35,1,cricket,Movies,2027-01-01
+Uttar Pradesh,South movie Hindi dubbed,29,1,cricket,Movies,2027-01-01
+Uttarakhand,South movie Hindi dubbed,23,1,cricket,Movies,2027-01-01
+West Bengal,South movie Hindi dubbed,25,1,cricket,Movies,2027-01-01
+Andaman and Nicobar Islands,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Andhra Pradesh,Virat Kohli,14,1,cricket,Sports,2027-01-01
+Arunachal Pradesh,Virat Kohli,5,1,cricket,Sports,2027-01-01
+Assam,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Bihar,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Chandigarh,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Chhattisgarh,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Dadra and Nagar Haveli,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Daman and Diu,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Delhi,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Goa,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Gujarat,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Haryana,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Himachal Pradesh,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Jammu & Kashmir,Virat Kohli,3,1,cricket,Sports,2027-01-01
+Jharkhand,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Karnataka,Virat Kohli,13,1,cricket,Sports,2027-01-01
+Kerala,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Lakshadweep,Virat Kohli,0,1,cricket,Sports,2027-01-01
+Madhya Pradesh,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Maharashtra,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Manipur,Virat Kohli,2,1,cricket,Sports,2027-01-01
+Meghalaya,Virat Kohli,4,1,cricket,Sports,2027-01-01
+Mizoram,Virat Kohli,3,1,cricket,Sports,2027-01-01
+Nagaland,Virat Kohli,5,1,cricket,Sports,2027-01-01
+Odisha,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Puducherry,Virat Kohli,9,1,cricket,Sports,2027-01-01
+Punjab,Virat Kohli,6,1,cricket,Sports,2027-01-01
+Rajasthan,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Sikkim,Virat Kohli,4,1,cricket,Sports,2027-01-01
+Tamil Nadu,Virat Kohli,9,1,cricket,Sports,2027-01-01
+Telangana,Virat Kohli,13,1,cricket,Sports,2027-01-01
+Tripura,Virat Kohli,5,1,cricket,Sports,2027-01-01
+Uttar Pradesh,Virat Kohli,8,1,cricket,Sports,2027-01-01
+Uttarakhand,Virat Kohli,9,1,cricket,Sports,2027-01-01
+West Bengal,Virat Kohli,7,1,cricket,Sports,2027-01-01
+Andaman and Nicobar Islands,cricket,45,1,cricket,Anchor,2027-01-01
+Andhra Pradesh,cricket,71,1,cricket,Anchor,2027-01-01
+Arunachal Pradesh,cricket,32,1,cricket,Anchor,2027-01-01
+Assam,cricket,37,1,cricket,Anchor,2027-01-01
+Bihar,cricket,32,1,cricket,Anchor,2027-01-01
+Chandigarh,cricket,44,1,cricket,Anchor,2027-01-01
+Chhattisgarh,cricket,35,1,cricket,Anchor,2027-01-01
+Dadra and Nagar Haveli,cricket,38,1,cricket,Anchor,2027-01-01
+Daman and Diu,cricket,43,1,cricket,Anchor,2027-01-01
+Delhi,cricket,34,1,cricket,Anchor,2027-01-01
+Goa,cricket,49,1,cricket,Anchor,2027-01-01
+Gujarat,cricket,38,1,cricket,Anchor,2027-01-01
+Haryana,cricket,41,1,cricket,Anchor,2027-01-01
+Himachal Pradesh,cricket,37,1,cricket,Anchor,2027-01-01
+Jammu & Kashmir,cricket,20,1,cricket,Anchor,2027-01-01
+Jharkhand,cricket,32,1,cricket,Anchor,2027-01-01
+Karnataka,cricket,55,1,cricket,Anchor,2027-01-01
+Kerala,cricket,54,1,cricket,Anchor,2027-01-01
+Lakshadweep,cricket,0,1,cricket,Anchor,2027-01-01
+Madhya Pradesh,cricket,35,1,cricket,Anchor,2027-01-01
+Maharashtra,cricket,41,1,cricket,Anchor,2027-01-01
+Manipur,cricket,20,1,cricket,Anchor,2027-01-01
+Meghalaya,cricket,33,1,cricket,Anchor,2027-01-01
+Mizoram,cricket,34,1,cricket,Anchor,2027-01-01
+Nagaland,cricket,32,1,cricket,Anchor,2027-01-01
+Odisha,cricket,41,1,cricket,Anchor,2027-01-01
+Puducherry,cricket,75,1,cricket,Anchor,2027-01-01
+Punjab,cricket,47,1,cricket,Anchor,2027-01-01
+Rajasthan,cricket,38,1,cricket,Anchor,2027-01-01
+Sikkim,cricket,28,1,cricket,Anchor,2027-01-01
+Tamil Nadu,cricket,72,1,cricket,Anchor,2027-01-01
+Telangana,cricket,61,1,cricket,Anchor,2027-01-01
+Tripura,cricket,35,1,cricket,Anchor,2027-01-01
+Uttar Pradesh,cricket,36,1,cricket,Anchor,2027-01-01
+Uttarakhand,cricket,40,1,cricket,Anchor,2027-01-01
+West Bengal,cricket,36,1,cricket,Anchor,2027-01-01
+Andaman and Nicobar Islands,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Andhra Pradesh,business ideas,6,2,cricket,Business & Startups,2027-01-01
+Arunachal Pradesh,business ideas,8,2,cricket,Business & Startups,2027-01-01
+Assam,business ideas,6,2,cricket,Business & Startups,2027-01-01
+Bihar,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Chandigarh,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Chhattisgarh,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Dadra and Nagar Haveli,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Daman and Diu,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Delhi,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Goa,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Gujarat,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Haryana,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Himachal Pradesh,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Jammu & Kashmir,business ideas,2,2,cricket,Business & Startups,2027-01-01
+Jharkhand,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Karnataka,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Kerala,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Lakshadweep,business ideas,0,2,cricket,Business & Startups,2027-01-01
+Madhya Pradesh,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Maharashtra,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Manipur,business ideas,7,2,cricket,Business & Startups,2027-01-01
+Meghalaya,business ideas,5,2,cricket,Business & Startups,2027-01-01
+Mizoram,business ideas,7,2,cricket,Business & Startups,2027-01-01
+Nagaland,business ideas,7,2,cricket,Business & Startups,2027-01-01
+Odisha,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Puducherry,business ideas,7,2,cricket,Business & Startups,2027-01-01
+Punjab,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Rajasthan,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Sikkim,business ideas,6,2,cricket,Business & Startups,2027-01-01
+Tamil Nadu,business ideas,8,2,cricket,Business & Startups,2027-01-01
+Telangana,business ideas,6,2,cricket,Business & Startups,2027-01-01
+Tripura,business ideas,6,2,cricket,Business & Startups,2027-01-01
+Uttar Pradesh,business ideas,3,2,cricket,Business & Startups,2027-01-01
+Uttarakhand,business ideas,3,2,cricket,Business & Startups,2027-01-01
+West Bengal,business ideas,4,2,cricket,Business & Startups,2027-01-01
+Andaman and Nicobar Islands,devotional songs,6,2,cricket,Devotional & Spiritual,2027-01-01
+Andhra Pradesh,devotional songs,13,2,cricket,Devotional & Spiritual,2027-01-01
+Arunachal Pradesh,devotional songs,2,2,cricket,Devotional & Spiritual,2027-01-01
+Assam,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Bihar,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Chandigarh,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Chhattisgarh,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Dadra and Nagar Haveli,devotional songs,2,2,cricket,Devotional & Spiritual,2027-01-01
+Daman and Diu,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Delhi,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Goa,devotional songs,2,2,cricket,Devotional & Spiritual,2027-01-01
+Gujarat,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Haryana,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Himachal Pradesh,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Jammu & Kashmir,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Jharkhand,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Karnataka,devotional songs,16,2,cricket,Devotional & Spiritual,2027-01-01
+Kerala,devotional songs,40,2,cricket,Devotional & Spiritual,2027-01-01
+Lakshadweep,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Madhya Pradesh,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Maharashtra,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Manipur,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Meghalaya,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Mizoram,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Nagaland,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Odisha,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Puducherry,devotional songs,17,2,cricket,Devotional & Spiritual,2027-01-01
+Punjab,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Rajasthan,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Sikkim,devotional songs,1,2,cricket,Devotional & Spiritual,2027-01-01
+Tamil Nadu,devotional songs,14,2,cricket,Devotional & Spiritual,2027-01-01
+Telangana,devotional songs,11,2,cricket,Devotional & Spiritual,2027-01-01
+Tripura,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Uttar Pradesh,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Uttarakhand,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+West Bengal,devotional songs,0,2,cricket,Devotional & Spiritual,2027-01-01
+Andaman and Nicobar Islands,roast,14,2,cricket,Comedy & Entertainment,2027-01-01
+Andhra Pradesh,roast,6,2,cricket,Comedy & Entertainment,2027-01-01
+Arunachal Pradesh,roast,22,2,cricket,Comedy & Entertainment,2027-01-01
+Assam,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Bihar,roast,9,2,cricket,Comedy & Entertainment,2027-01-01
+Chandigarh,roast,15,2,cricket,Comedy & Entertainment,2027-01-01
+Chhattisgarh,roast,14,2,cricket,Comedy & Entertainment,2027-01-01
+Dadra and Nagar Haveli,roast,13,2,cricket,Comedy & Entertainment,2027-01-01
+Daman and Diu,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Delhi,roast,19,2,cricket,Comedy & Entertainment,2027-01-01
+Goa,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Gujarat,roast,9,2,cricket,Comedy & Entertainment,2027-01-01
+Haryana,roast,15,2,cricket,Comedy & Entertainment,2027-01-01
+Himachal Pradesh,roast,16,2,cricket,Comedy & Entertainment,2027-01-01
+Jammu & Kashmir,roast,8,2,cricket,Comedy & Entertainment,2027-01-01
+Jharkhand,roast,14,2,cricket,Comedy & Entertainment,2027-01-01
+Karnataka,roast,10,2,cricket,Comedy & Entertainment,2027-01-01
+Kerala,roast,20,2,cricket,Comedy & Entertainment,2027-01-01
+Lakshadweep,roast,0,2,cricket,Comedy & Entertainment,2027-01-01
+Madhya Pradesh,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Maharashtra,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Manipur,roast,21,2,cricket,Comedy & Entertainment,2027-01-01
+Meghalaya,roast,18,2,cricket,Comedy & Entertainment,2027-01-01
+Mizoram,roast,26,2,cricket,Comedy & Entertainment,2027-01-01
+Nagaland,roast,16,2,cricket,Comedy & Entertainment,2027-01-01
+Odisha,roast,10,2,cricket,Comedy & Entertainment,2027-01-01
+Puducherry,roast,10,2,cricket,Comedy & Entertainment,2027-01-01
+Punjab,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Rajasthan,roast,13,2,cricket,Comedy & Entertainment,2027-01-01
+Sikkim,roast,17,2,cricket,Comedy & Entertainment,2027-01-01
+Tamil Nadu,roast,8,2,cricket,Comedy & Entertainment,2027-01-01
+Telangana,roast,7,2,cricket,Comedy & Entertainment,2027-01-01
+Tripura,roast,12,2,cricket,Comedy & Entertainment,2027-01-01
+Uttar Pradesh,roast,11,2,cricket,Comedy & Entertainment,2027-01-01
+Uttarakhand,roast,18,2,cricket,Comedy & Entertainment,2027-01-01
+West Bengal,roast,14,2,cricket,Comedy & Entertainment,2027-01-01
+Andaman and Nicobar Islands,electric scooter,1,2,cricket,Automobiles,2027-01-01
+Andhra Pradesh,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Arunachal Pradesh,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Assam,electric scooter,1,2,cricket,Automobiles,2027-01-01
+Bihar,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Chandigarh,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Chhattisgarh,electric scooter,4,2,cricket,Automobiles,2027-01-01
+Dadra and Nagar Haveli,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Daman and Diu,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Delhi,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Goa,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Gujarat,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Haryana,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Himachal Pradesh,electric scooter,1,2,cricket,Automobiles,2027-01-01
+Jammu & Kashmir,electric scooter,1,2,cricket,Automobiles,2027-01-01
+Jharkhand,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Karnataka,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Kerala,electric scooter,4,2,cricket,Automobiles,2027-01-01
+Lakshadweep,electric scooter,0,2,cricket,Automobiles,2027-01-01
+Madhya Pradesh,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Maharashtra,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Manipur,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Meghalaya,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Mizoram,electric scooter,9,2,cricket,Automobiles,2027-01-01
+Nagaland,electric scooter,1,2,cricket,Automobiles,2027-01-01
+Odisha,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Puducherry,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Punjab,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Rajasthan,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Sikkim,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Tamil Nadu,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Telangana,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Tripura,electric scooter,2,2,cricket,Automobiles,2027-01-01
+Uttar Pradesh,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Uttarakhand,electric scooter,3,2,cricket,Automobiles,2027-01-01
+West Bengal,electric scooter,3,2,cricket,Automobiles,2027-01-01
+Andaman and Nicobar Islands,cricket,75,2,cricket,Anchor,2027-01-01
+Andhra Pradesh,cricket,72,2,cricket,Anchor,2027-01-01
+Arunachal Pradesh,cricket,66,2,cricket,Anchor,2027-01-01
+Assam,cricket,81,2,cricket,Anchor,2027-01-01
+Bihar,cricket,86,2,cricket,Anchor,2027-01-01
+Chandigarh,cricket,79,2,cricket,Anchor,2027-01-01
+Chhattisgarh,cricket,77,2,cricket,Anchor,2027-01-01
+Dadra and Nagar Haveli,cricket,80,2,cricket,Anchor,2027-01-01
+Daman and Diu,cricket,82,2,cricket,Anchor,2027-01-01
+Delhi,cricket,73,2,cricket,Anchor,2027-01-01
+Goa,cricket,80,2,cricket,Anchor,2027-01-01
+Gujarat,cricket,85,2,cricket,Anchor,2027-01-01
+Haryana,cricket,78,2,cricket,Anchor,2027-01-01
+Himachal Pradesh,cricket,80,2,cricket,Anchor,2027-01-01
+Jammu & Kashmir,cricket,89,2,cricket,Anchor,2027-01-01
+Jharkhand,cricket,79,2,cricket,Anchor,2027-01-01
+Karnataka,cricket,67,2,cricket,Anchor,2027-01-01
+Kerala,cricket,32,2,cricket,Anchor,2027-01-01
+Lakshadweep,cricket,0,2,cricket,Anchor,2027-01-01
+Madhya Pradesh,cricket,82,2,cricket,Anchor,2027-01-01
+Maharashtra,cricket,81,2,cricket,Anchor,2027-01-01
+Manipur,cricket,69,2,cricket,Anchor,2027-01-01
+Meghalaya,cricket,74,2,cricket,Anchor,2027-01-01
+Mizoram,cricket,57,2,cricket,Anchor,2027-01-01
+Nagaland,cricket,75,2,cricket,Anchor,2027-01-01
+Odisha,cricket,83,2,cricket,Anchor,2027-01-01
+Puducherry,cricket,63,2,cricket,Anchor,2027-01-01
+Punjab,cricket,82,2,cricket,Anchor,2027-01-01
+Rajasthan,cricket,82,2,cricket,Anchor,2027-01-01
+Sikkim,cricket,73,2,cricket,Anchor,2027-01-01
+Tamil Nadu,cricket,67,2,cricket,Anchor,2027-01-01
+Telangana,cricket,73,2,cricket,Anchor,2027-01-01
+Tripura,cricket,80,2,cricket,Anchor,2027-01-01
+Uttar Pradesh,cricket,83,2,cricket,Anchor,2027-01-01
+Uttarakhand,cricket,76,2,cricket,Anchor,2027-01-01
+West Bengal,cricket,79,2,cricket,Anchor,2027-01-01
+Andaman and Nicobar Islands,mystery,9,3,cricket,Facts & Knowledge,2027-01-01
+Andhra Pradesh,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Arunachal Pradesh,mystery,15,3,cricket,Facts & Knowledge,2027-01-01
+Assam,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Bihar,mystery,4,3,cricket,Facts & Knowledge,2027-01-01
+Chandigarh,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Chhattisgarh,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Dadra and Nagar Haveli,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Daman and Diu,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Delhi,mystery,8,3,cricket,Facts & Knowledge,2027-01-01
+Goa,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Gujarat,mystery,4,3,cricket,Facts & Knowledge,2027-01-01
+Haryana,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Himachal Pradesh,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Jammu & Kashmir,mystery,4,3,cricket,Facts & Knowledge,2027-01-01
+Jharkhand,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Karnataka,mystery,8,3,cricket,Facts & Knowledge,2027-01-01
+Kerala,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Lakshadweep,mystery,0,3,cricket,Facts & Knowledge,2027-01-01
+Madhya Pradesh,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Maharashtra,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Manipur,mystery,16,3,cricket,Facts & Knowledge,2027-01-01
+Meghalaya,mystery,14,3,cricket,Facts & Knowledge,2027-01-01
+Mizoram,mystery,34,3,cricket,Facts & Knowledge,2027-01-01
+Nagaland,mystery,13,3,cricket,Facts & Knowledge,2027-01-01
+Odisha,mystery,4,3,cricket,Facts & Knowledge,2027-01-01
+Puducherry,mystery,17,3,cricket,Facts & Knowledge,2027-01-01
+Punjab,mystery,7,3,cricket,Facts & Knowledge,2027-01-01
+Rajasthan,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Sikkim,mystery,13,3,cricket,Facts & Knowledge,2027-01-01
+Tamil Nadu,mystery,17,3,cricket,Facts & Knowledge,2027-01-01
+Telangana,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Tripura,mystery,9,3,cricket,Facts & Knowledge,2027-01-01
+Uttar Pradesh,mystery,5,3,cricket,Facts & Knowledge,2027-01-01
+Uttarakhand,mystery,9,3,cricket,Facts & Knowledge,2027-01-01
+West Bengal,mystery,6,3,cricket,Facts & Knowledge,2027-01-01
+Andaman and Nicobar Islands,vastu,4,3,cricket,Astrology,2027-01-01
+Andhra Pradesh,vastu,6,3,cricket,Astrology,2027-01-01
+Arunachal Pradesh,vastu,3,3,cricket,Astrology,2027-01-01
+Assam,vastu,9,3,cricket,Astrology,2027-01-01
+Bihar,vastu,4,3,cricket,Astrology,2027-01-01
+Chandigarh,vastu,4,3,cricket,Astrology,2027-01-01
+Chhattisgarh,vastu,5,3,cricket,Astrology,2027-01-01
+Dadra and Nagar Haveli,vastu,5,3,cricket,Astrology,2027-01-01
+Daman and Diu,vastu,4,3,cricket,Astrology,2027-01-01
+Delhi,vastu,4,3,cricket,Astrology,2027-01-01
+Goa,vastu,7,3,cricket,Astrology,2027-01-01
+Gujarat,vastu,9,3,cricket,Astrology,2027-01-01
+Haryana,vastu,4,3,cricket,Astrology,2027-01-01
+Himachal Pradesh,vastu,3,3,cricket,Astrology,2027-01-01
+Jammu & Kashmir,vastu,2,3,cricket,Astrology,2027-01-01
+Jharkhand,vastu,4,3,cricket,Astrology,2027-01-01
+Karnataka,vastu,6,3,cricket,Astrology,2027-01-01
+Kerala,vastu,2,3,cricket,Astrology,2027-01-01
+Lakshadweep,vastu,0,3,cricket,Astrology,2027-01-01
+Madhya Pradesh,vastu,4,3,cricket,Astrology,2027-01-01
+Maharashtra,vastu,9,3,cricket,Astrology,2027-01-01
+Manipur,vastu,2,3,cricket,Astrology,2027-01-01
+Meghalaya,vastu,4,3,cricket,Astrology,2027-01-01
+Mizoram,vastu,2,3,cricket,Astrology,2027-01-01
+Nagaland,vastu,4,3,cricket,Astrology,2027-01-01
+Odisha,vastu,5,3,cricket,Astrology,2027-01-01
+Puducherry,vastu,4,3,cricket,Astrology,2027-01-01
+Punjab,vastu,3,3,cricket,Astrology,2027-01-01
+Rajasthan,vastu,4,3,cricket,Astrology,2027-01-01
+Sikkim,vastu,4,3,cricket,Astrology,2027-01-01
+Tamil Nadu,vastu,4,3,cricket,Astrology,2027-01-01
+Telangana,vastu,6,3,cricket,Astrology,2027-01-01
+Tripura,vastu,2,3,cricket,Astrology,2027-01-01
+Uttar Pradesh,vastu,4,3,cricket,Astrology,2027-01-01
+Uttarakhand,vastu,4,3,cricket,Astrology,2027-01-01
+West Bengal,vastu,4,3,cricket,Astrology,2027-01-01
+Andaman and Nicobar Islands,craft ideas,9,3,cricket,DIY & Crafts,2027-01-01
+Andhra Pradesh,craft ideas,6,3,cricket,DIY & Crafts,2027-01-01
+Arunachal Pradesh,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Assam,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Bihar,craft ideas,3,3,cricket,DIY & Crafts,2027-01-01
+Chandigarh,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Chhattisgarh,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Dadra and Nagar Haveli,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Daman and Diu,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Delhi,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Goa,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Gujarat,craft ideas,3,3,cricket,DIY & Crafts,2027-01-01
+Haryana,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Himachal Pradesh,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Jammu & Kashmir,craft ideas,2,3,cricket,DIY & Crafts,2027-01-01
+Jharkhand,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Karnataka,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Kerala,craft ideas,19,3,cricket,DIY & Crafts,2027-01-01
+Lakshadweep,craft ideas,0,3,cricket,DIY & Crafts,2027-01-01
+Madhya Pradesh,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Maharashtra,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Manipur,craft ideas,6,3,cricket,DIY & Crafts,2027-01-01
+Meghalaya,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Mizoram,craft ideas,7,3,cricket,DIY & Crafts,2027-01-01
+Nagaland,craft ideas,6,3,cricket,DIY & Crafts,2027-01-01
+Odisha,craft ideas,3,3,cricket,DIY & Crafts,2027-01-01
+Puducherry,craft ideas,9,3,cricket,DIY & Crafts,2027-01-01
+Punjab,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Rajasthan,craft ideas,3,3,cricket,DIY & Crafts,2027-01-01
+Sikkim,craft ideas,6,3,cricket,DIY & Crafts,2027-01-01
+Tamil Nadu,craft ideas,10,3,cricket,DIY & Crafts,2027-01-01
+Telangana,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Tripura,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Uttar Pradesh,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+Uttarakhand,craft ideas,5,3,cricket,DIY & Crafts,2027-01-01
+West Bengal,craft ideas,4,3,cricket,DIY & Crafts,2027-01-01
+Andaman and Nicobar Islands,home tour,3,3,cricket,Home & Interior,2027-01-01
+Andhra Pradesh,home tour,8,3,cricket,Home & Interior,2027-01-01
+Arunachal Pradesh,home tour,5,3,cricket,Home & Interior,2027-01-01
+Assam,home tour,4,3,cricket,Home & Interior,2027-01-01
+Bihar,home tour,1,3,cricket,Home & Interior,2027-01-01
+Chandigarh,home tour,3,3,cricket,Home & Interior,2027-01-01
+Chhattisgarh,home tour,2,3,cricket,Home & Interior,2027-01-01
+Dadra and Nagar Haveli,home tour,2,3,cricket,Home & Interior,2027-01-01
+Daman and Diu,home tour,2,3,cricket,Home & Interior,2027-01-01
+Delhi,home tour,3,3,cricket,Home & Interior,2027-01-01
+Goa,home tour,1,3,cricket,Home & Interior,2027-01-01
+Gujarat,home tour,1,3,cricket,Home & Interior,2027-01-01
+Haryana,home tour,3,3,cricket,Home & Interior,2027-01-01
+Himachal Pradesh,home tour,3,3,cricket,Home & Interior,2027-01-01
+Jammu & Kashmir,home tour,1,3,cricket,Home & Interior,2027-01-01
+Jharkhand,home tour,2,3,cricket,Home & Interior,2027-01-01
+Karnataka,home tour,5,3,cricket,Home & Interior,2027-01-01
+Kerala,home tour,14,3,cricket,Home & Interior,2027-01-01
+Lakshadweep,home tour,0,3,cricket,Home & Interior,2027-01-01
+Madhya Pradesh,home tour,1,3,cricket,Home & Interior,2027-01-01
+Maharashtra,home tour,2,3,cricket,Home & Interior,2027-01-01
+Manipur,home tour,3,3,cricket,Home & Interior,2027-01-01
+Meghalaya,home tour,3,3,cricket,Home & Interior,2027-01-01
+Mizoram,home tour,5,3,cricket,Home & Interior,2027-01-01
+Nagaland,home tour,3,3,cricket,Home & Interior,2027-01-01
+Odisha,home tour,1,3,cricket,Home & Interior,2027-01-01
+Puducherry,home tour,8,3,cricket,Home & Interior,2027-01-01
+Punjab,home tour,3,3,cricket,Home & Interior,2027-01-01
+Rajasthan,home tour,2,3,cricket,Home & Interior,2027-01-01
+Sikkim,home tour,4,3,cricket,Home & Interior,2027-01-01
+Tamil Nadu,home tour,7,3,cricket,Home & Interior,2027-01-01
+Telangana,home tour,7,3,cricket,Home & Interior,2027-01-01
+Tripura,home tour,3,3,cricket,Home & Interior,2027-01-01
+Uttar Pradesh,home tour,1,3,cricket,Home & Interior,2027-01-01
+Uttarakhand,home tour,2,3,cricket,Home & Interior,2027-01-01
+West Bengal,home tour,2,3,cricket,Home & Interior,2027-01-01
+Andaman and Nicobar Islands,cricket,75,3,cricket,Anchor,2027-01-01
+Andhra Pradesh,cricket,75,3,cricket,Anchor,2027-01-01
+Arunachal Pradesh,cricket,72,3,cricket,Anchor,2027-01-01
+Assam,cricket,77,3,cricket,Anchor,2027-01-01
+Bihar,cricket,88,3,cricket,Anchor,2027-01-01
+Chandigarh,cricket,82,3,cricket,Anchor,2027-01-01
+Chhattisgarh,cricket,82,3,cricket,Anchor,2027-01-01
+Dadra and Nagar Haveli,cricket,82,3,cricket,Anchor,2027-01-01
+Daman and Diu,cricket,85,3,cricket,Anchor,2027-01-01
+Delhi,cricket,80,3,cricket,Anchor,2027-01-01
+Goa,cricket,81,3,cricket,Anchor,2027-01-01
+Gujarat,cricket,83,3,cricket,Anchor,2027-01-01
+Haryana,cricket,82,3,cricket,Anchor,2027-01-01
+Himachal Pradesh,cricket,84,3,cricket,Anchor,2027-01-01
+Jammu & Kashmir,cricket,91,3,cricket,Anchor,2027-01-01
+Jharkhand,cricket,83,3,cricket,Anchor,2027-01-01
+Karnataka,cricket,76,3,cricket,Anchor,2027-01-01
+Kerala,cricket,58,3,cricket,Anchor,2027-01-01
+Lakshadweep,cricket,0,3,cricket,Anchor,2027-01-01
+Madhya Pradesh,cricket,86,3,cricket,Anchor,2027-01-01
+Maharashtra,cricket,80,3,cricket,Anchor,2027-01-01
+Manipur,cricket,73,3,cricket,Anchor,2027-01-01
+Meghalaya,cricket,74,3,cricket,Anchor,2027-01-01
+Mizoram,cricket,52,3,cricket,Anchor,2027-01-01
+Nagaland,cricket,74,3,cricket,Anchor,2027-01-01
+Odisha,cricket,87,3,cricket,Anchor,2027-01-01
+Puducherry,cricket,62,3,cricket,Anchor,2027-01-01
+Punjab,cricket,82,3,cricket,Anchor,2027-01-01
+Rajasthan,cricket,86,3,cricket,Anchor,2027-01-01
+Sikkim,cricket,73,3,cricket,Anchor,2027-01-01
+Tamil Nadu,cricket,62,3,cricket,Anchor,2027-01-01
+Telangana,cricket,76,3,cricket,Anchor,2027-01-01
+Tripura,cricket,82,3,cricket,Anchor,2027-01-01
+Uttar Pradesh,cricket,85,3,cricket,Anchor,2027-01-01
+Uttarakhand,cricket,80,3,cricket,Anchor,2027-01-01
+West Bengal,cricket,84,3,cricket,Anchor,2027-01-01
+Andaman and Nicobar Islands,சமையல்,1,4,Excel,Food,2027-01-01
+Andhra Pradesh,சமையல்,0,4,Excel,Food,2027-01-01
+Arunachal Pradesh,சமையல்,0,4,Excel,Food,2027-01-01
+Assam,சமையல்,0,4,Excel,Food,2027-01-01
+Bihar,சமையல்,0,4,Excel,Food,2027-01-01
+Chandigarh,சமையல்,0,4,Excel,Food,2027-01-01
+Chhattisgarh,சமையல்,0,4,Excel,Food,2027-01-01
+Dadra and Nagar Haveli,சமையல்,0,4,Excel,Food,2027-01-01
+Daman and Diu,சமையல்,0,4,Excel,Food,2027-01-01
+Delhi,சமையல்,0,4,Excel,Food,2027-01-01
+Goa,சமையல்,0,4,Excel,Food,2027-01-01
+Gujarat,சமையல்,0,4,Excel,Food,2027-01-01
+Haryana,சமையல்,0,4,Excel,Food,2027-01-01
+Himachal Pradesh,சமையல்,0,4,Excel,Food,2027-01-01
+Jammu & Kashmir,சமையல்,0,4,Excel,Food,2027-01-01
+Jharkhand,சமையல்,0,4,Excel,Food,2027-01-01
+Karnataka,சமையல்,0,4,Excel,Food,2027-01-01
+Kerala,சமையல்,0,4,Excel,Food,2027-01-01
+Lakshadweep,சமையல்,0,4,Excel,Food,2027-01-01
+Madhya Pradesh,சமையல்,0,4,Excel,Food,2027-01-01
+Maharashtra,சமையல்,0,4,Excel,Food,2027-01-01
+Manipur,சமையல்,0,4,Excel,Food,2027-01-01
+Meghalaya,சமையல்,0,4,Excel,Food,2027-01-01
+Mizoram,சமையல்,0,4,Excel,Food,2027-01-01
+Nagaland,சமையல்,0,4,Excel,Food,2027-01-01
+Odisha,சமையல்,0,4,Excel,Food,2027-01-01
+Puducherry,சமையல்,7,4,Excel,Food,2027-01-01
+Punjab,சமையல்,0,4,Excel,Food,2027-01-01
+Rajasthan,சமையல்,0,4,Excel,Food,2027-01-01
+Sikkim,சமையல்,0,4,Excel,Food,2027-01-01
+Tamil Nadu,சமையல்,13,4,Excel,Food,2027-01-01
+Telangana,சமையல்,0,4,Excel,Food,2027-01-01
+Tripura,சமையல்,0,4,Excel,Food,2027-01-01
+Uttar Pradesh,சமையல்,0,4,Excel,Food,2027-01-01
+Uttarakhand,சமையல்,0,4,Excel,Food,2027-01-01
+West Bengal,சமையல்,0,4,Excel,Food,2027-01-01
+Andaman and Nicobar Islands,breaking news,20,4,Excel,News,2027-01-01
+Andhra Pradesh,breaking news,13,4,Excel,News,2027-01-01
+Arunachal Pradesh,breaking news,10,4,Excel,News,2027-01-01
+Assam,breaking news,23,4,Excel,News,2027-01-01
+Bihar,breaking news,21,4,Excel,News,2027-01-01
+Chandigarh,breaking news,22,4,Excel,News,2027-01-01
+Chhattisgarh,breaking news,12,4,Excel,News,2027-01-01
+Dadra and Nagar Haveli,breaking news,4,4,Excel,News,2027-01-01
+Daman and Diu,breaking news,7,4,Excel,News,2027-01-01
+Delhi,breaking news,12,4,Excel,News,2027-01-01
+Goa,breaking news,13,4,Excel,News,2027-01-01
+Gujarat,breaking news,10,4,Excel,News,2027-01-01
+Haryana,breaking news,33,4,Excel,News,2027-01-01
+Himachal Pradesh,breaking news,12,4,Excel,News,2027-01-01
+Jammu & Kashmir,breaking news,22,4,Excel,News,2027-01-01
+Jharkhand,breaking news,12,4,Excel,News,2027-01-01
+Karnataka,breaking news,10,4,Excel,News,2027-01-01
+Kerala,breaking news,15,4,Excel,News,2027-01-01
+Lakshadweep,breaking news,0,4,Excel,News,2027-01-01
+Madhya Pradesh,breaking news,12,4,Excel,News,2027-01-01
+Maharashtra,breaking news,11,4,Excel,News,2027-01-01
+Manipur,breaking news,23,4,Excel,News,2027-01-01
+Meghalaya,breaking news,17,4,Excel,News,2027-01-01
+Mizoram,breaking news,14,4,Excel,News,2027-01-01
+Nagaland,breaking news,21,4,Excel,News,2027-01-01
+Odisha,breaking news,15,4,Excel,News,2027-01-01
+Puducherry,breaking news,11,4,Excel,News,2027-01-01
+Punjab,breaking news,20,4,Excel,News,2027-01-01
+Rajasthan,breaking news,14,4,Excel,News,2027-01-01
+Sikkim,breaking news,12,4,Excel,News,2027-01-01
+Tamil Nadu,breaking news,14,4,Excel,News,2027-01-01
+Telangana,breaking news,19,4,Excel,News,2027-01-01
+Tripura,breaking news,20,4,Excel,News,2027-01-01
+Uttar Pradesh,breaking news,20,4,Excel,News,2027-01-01
+Uttarakhand,breaking news,11,4,Excel,News,2027-01-01
+West Bengal,breaking news,12,4,Excel,News,2027-01-01
+Andaman and Nicobar Islands,skincare,16,4,Excel,Beauty & Lifestyle,2027-01-01
+Andhra Pradesh,skincare,9,4,Excel,Beauty & Lifestyle,2027-01-01
+Arunachal Pradesh,skincare,22,4,Excel,Beauty & Lifestyle,2027-01-01
+Assam,skincare,13,4,Excel,Beauty & Lifestyle,2027-01-01
+Bihar,skincare,7,4,Excel,Beauty & Lifestyle,2027-01-01
+Chandigarh,skincare,9,4,Excel,Beauty & Lifestyle,2027-01-01
+Chhattisgarh,skincare,7,4,Excel,Beauty & Lifestyle,2027-01-01
+Dadra and Nagar Haveli,skincare,7,4,Excel,Beauty & Lifestyle,2027-01-01
+Daman and Diu,skincare,10,4,Excel,Beauty & Lifestyle,2027-01-01
+Delhi,skincare,8,4,Excel,Beauty & Lifestyle,2027-01-01
+Goa,skincare,12,4,Excel,Beauty & Lifestyle,2027-01-01
+Gujarat,skincare,6,4,Excel,Beauty & Lifestyle,2027-01-01
+Haryana,skincare,5,4,Excel,Beauty & Lifestyle,2027-01-01
+Himachal Pradesh,skincare,9,4,Excel,Beauty & Lifestyle,2027-01-01
+Jammu & Kashmir,skincare,11,4,Excel,Beauty & Lifestyle,2027-01-01
+Jharkhand,skincare,10,4,Excel,Beauty & Lifestyle,2027-01-01
+Karnataka,skincare,10,4,Excel,Beauty & Lifestyle,2027-01-01
+Kerala,skincare,21,4,Excel,Beauty & Lifestyle,2027-01-01
+Lakshadweep,skincare,0,4,Excel,Beauty & Lifestyle,2027-01-01
+Madhya Pradesh,skincare,7,4,Excel,Beauty & Lifestyle,2027-01-01
+Maharashtra,skincare,9,4,Excel,Beauty & Lifestyle,2027-01-01
+Manipur,skincare,23,4,Excel,Beauty & Lifestyle,2027-01-01
+Meghalaya,skincare,22,4,Excel,Beauty & Lifestyle,2027-01-01
+Mizoram,skincare,47,4,Excel,Beauty & Lifestyle,2027-01-01
+Nagaland,skincare,29,4,Excel,Beauty & Lifestyle,2027-01-01
+Odisha,skincare,8,4,Excel,Beauty & Lifestyle,2027-01-01
+Puducherry,skincare,10,4,Excel,Beauty & Lifestyle,2027-01-01
+Punjab,skincare,11,4,Excel,Beauty & Lifestyle,2027-01-01
+Rajasthan,skincare,9,4,Excel,Beauty & Lifestyle,2027-01-01
+Sikkim,skincare,16,4,Excel,Beauty & Lifestyle,2027-01-01
+Tamil Nadu,skincare,8,4,Excel,Beauty & Lifestyle,2027-01-01
+Telangana,skincare,8,4,Excel,Beauty & Lifestyle,2027-01-01
+Tripura,skincare,24,4,Excel,Beauty & Lifestyle,2027-01-01
+Uttar Pradesh,skincare,7,4,Excel,Beauty & Lifestyle,2027-01-01
+Uttarakhand,skincare,11,4,Excel,Beauty & Lifestyle,2027-01-01
+West Bengal,skincare,12,4,Excel,Beauty & Lifestyle,2027-01-01
+Andaman and Nicobar Islands,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Andhra Pradesh,govt jobs,7,4,Excel,Government jobs,2027-01-01
+Arunachal Pradesh,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Assam,govt jobs,3,4,Excel,Government jobs,2027-01-01
+Bihar,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Chandigarh,govt jobs,4,4,Excel,Government jobs,2027-01-01
+Chhattisgarh,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Dadra and Nagar Haveli,govt jobs,0,4,Excel,Government jobs,2027-01-01
+Daman and Diu,govt jobs,0,4,Excel,Government jobs,2027-01-01
+Delhi,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Goa,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Gujarat,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Haryana,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Himachal Pradesh,govt jobs,8,4,Excel,Government jobs,2027-01-01
+Jammu & Kashmir,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Jharkhand,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Karnataka,govt jobs,3,4,Excel,Government jobs,2027-01-01
+Kerala,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Lakshadweep,govt jobs,0,4,Excel,Government jobs,2027-01-01
+Madhya Pradesh,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Maharashtra,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Manipur,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Meghalaya,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Mizoram,govt jobs,0,4,Excel,Government jobs,2027-01-01
+Nagaland,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Odisha,govt jobs,4,4,Excel,Government jobs,2027-01-01
+Puducherry,govt jobs,3,4,Excel,Government jobs,2027-01-01
+Punjab,govt jobs,5,4,Excel,Government jobs,2027-01-01
+Rajasthan,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Sikkim,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Tamil Nadu,govt jobs,3,4,Excel,Government jobs,2027-01-01
+Telangana,govt jobs,5,4,Excel,Government jobs,2027-01-01
+Tripura,govt jobs,2,4,Excel,Government jobs,2027-01-01
+Uttar Pradesh,govt jobs,1,4,Excel,Government jobs,2027-01-01
+Uttarakhand,govt jobs,2,4,Excel,Government jobs,2027-01-01
+West Bengal,govt jobs,4,4,Excel,Government jobs,2027-01-01
+Andaman and Nicobar Islands,Excel,62,4,Excel,Education,2027-01-01
+Andhra Pradesh,Excel,71,4,Excel,Education,2027-01-01
+Arunachal Pradesh,Excel,67,4,Excel,Education,2027-01-01
+Assam,Excel,61,4,Excel,Education,2027-01-01
+Bihar,Excel,71,4,Excel,Education,2027-01-01
+Chandigarh,Excel,65,4,Excel,Education,2027-01-01
+Chhattisgarh,Excel,80,4,Excel,Education,2027-01-01
+Dadra and Nagar Haveli,Excel,89,4,Excel,Education,2027-01-01
+Daman and Diu,Excel,83,4,Excel,Education,2027-01-01
+Delhi,Excel,79,4,Excel,Education,2027-01-01
+Goa,Excel,74,4,Excel,Education,2027-01-01
+Gujarat,Excel,83,4,Excel,Education,2027-01-01
+Haryana,Excel,60,4,Excel,Education,2027-01-01
+Himachal Pradesh,Excel,71,4,Excel,Education,2027-01-01
+Jammu & Kashmir,Excel,65,4,Excel,Education,2027-01-01
+Jharkhand,Excel,77,4,Excel,Education,2027-01-01
+Karnataka,Excel,77,4,Excel,Education,2027-01-01
+Kerala,Excel,63,4,Excel,Education,2027-01-01
+Lakshadweep,Excel,0,4,Excel,Education,2027-01-01
+Madhya Pradesh,Excel,79,4,Excel,Education,2027-01-01
+Maharashtra,Excel,79,4,Excel,Education,2027-01-01
+Manipur,Excel,52,4,Excel,Education,2027-01-01
+Meghalaya,Excel,59,4,Excel,Education,2027-01-01
+Mizoram,Excel,39,4,Excel,Education,2027-01-01
+Nagaland,Excel,49,4,Excel,Education,2027-01-01
+Odisha,Excel,73,4,Excel,Education,2027-01-01
+Puducherry,Excel,69,4,Excel,Education,2027-01-01
+Punjab,Excel,64,4,Excel,Education,2027-01-01
+Rajasthan,Excel,75,4,Excel,Education,2027-01-01
+Sikkim,Excel,71,4,Excel,Education,2027-01-01
+Tamil Nadu,Excel,62,4,Excel,Education,2027-01-01
+Telangana,Excel,68,4,Excel,Education,2027-01-01
+Tripura,Excel,54,4,Excel,Education,2027-01-01
+Uttar Pradesh,Excel,72,4,Excel,Education,2027-01-01
+Uttarakhand,Excel,76,4,Excel,Education,2027-01-01
+West Bengal,Excel,72,4,Excel,Education,2027-01-01
+Andaman and Nicobar Islands,share market Tamil,23,5,bike review,Finance,2027-01-01
+Andhra Pradesh,share market Tamil,0,5,bike review,Finance,2027-01-01
+Arunachal Pradesh,share market Tamil,0,5,bike review,Finance,2027-01-01
+Assam,share market Tamil,1,5,bike review,Finance,2027-01-01
+Bihar,share market Tamil,1,5,bike review,Finance,2027-01-01
+Chandigarh,share market Tamil,5,5,bike review,Finance,2027-01-01
+Chhattisgarh,share market Tamil,1,5,bike review,Finance,2027-01-01
+Dadra and Nagar Haveli,share market Tamil,0,5,bike review,Finance,2027-01-01
+Daman and Diu,share market Tamil,0,5,bike review,Finance,2027-01-01
+Delhi,share market Tamil,2,5,bike review,Finance,2027-01-01
+Goa,share market Tamil,0,5,bike review,Finance,2027-01-01
+Gujarat,share market Tamil,3,5,bike review,Finance,2027-01-01
+Haryana,share market Tamil,2,5,bike review,Finance,2027-01-01
+Himachal Pradesh,share market Tamil,2,5,bike review,Finance,2027-01-01
+Jammu & Kashmir,share market Tamil,11,5,bike review,Finance,2027-01-01
+Jharkhand,share market Tamil,1,5,bike review,Finance,2027-01-01
+Karnataka,share market Tamil,8,5,bike review,Finance,2027-01-01
+Kerala,share market Tamil,2,5,bike review,Finance,2027-01-01
+Lakshadweep,share market Tamil,0,5,bike review,Finance,2027-01-01
+Madhya Pradesh,share market Tamil,2,5,bike review,Finance,2027-01-01
+Maharashtra,share market Tamil,3,5,bike review,Finance,2027-01-01
+Manipur,share market Tamil,0,5,bike review,Finance,2027-01-01
+Meghalaya,share market Tamil,0,5,bike review,Finance,2027-01-01
+Mizoram,share market Tamil,0,5,bike review,Finance,2027-01-01
+Nagaland,share market Tamil,0,5,bike review,Finance,2027-01-01
+Odisha,share market Tamil,1,5,bike review,Finance,2027-01-01
+Puducherry,share market Tamil,42,5,bike review,Finance,2027-01-01
+Punjab,share market Tamil,3,5,bike review,Finance,2027-01-01
+Rajasthan,share market Tamil,2,5,bike review,Finance,2027-01-01
+Sikkim,share market Tamil,0,5,bike review,Finance,2027-01-01
+Tamil Nadu,share market Tamil,44,5,bike review,Finance,2027-01-01
+Telangana,share market Tamil,0,5,bike review,Finance,2027-01-01
+Tripura,share market Tamil,2,5,bike review,Finance,2027-01-01
+Uttar Pradesh,share market Tamil,1,5,bike review,Finance,2027-01-01
+Uttarakhand,share market Tamil,1,5,bike review,Finance,2027-01-01
+West Bengal,share market Tamil,1,5,bike review,Finance,2027-01-01
+Andaman and Nicobar Islands,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Andhra Pradesh,UPSC Telugu,55,5,bike review,Education,2027-01-01
+Arunachal Pradesh,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Assam,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Bihar,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Chandigarh,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Chhattisgarh,UPSC Telugu,3,5,bike review,Education,2027-01-01
+Dadra and Nagar Haveli,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Daman and Diu,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Delhi,UPSC Telugu,6,5,bike review,Education,2027-01-01
+Goa,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Gujarat,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Haryana,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Himachal Pradesh,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Jammu & Kashmir,UPSC Telugu,5,5,bike review,Education,2027-01-01
+Jharkhand,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Karnataka,UPSC Telugu,8,5,bike review,Education,2027-01-01
+Kerala,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Lakshadweep,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Madhya Pradesh,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Maharashtra,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Manipur,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Meghalaya,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Mizoram,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Nagaland,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Odisha,UPSC Telugu,4,5,bike review,Education,2027-01-01
+Puducherry,UPSC Telugu,8,5,bike review,Education,2027-01-01
+Punjab,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Rajasthan,UPSC Telugu,2,5,bike review,Education,2027-01-01
+Sikkim,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Tamil Nadu,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Telangana,UPSC Telugu,53,5,bike review,Education,2027-01-01
+Tripura,UPSC Telugu,1,5,bike review,Education,2027-01-01
+Uttar Pradesh,UPSC Telugu,3,5,bike review,Education,2027-01-01
+Uttarakhand,UPSC Telugu,3,5,bike review,Education,2027-01-01
+West Bengal,UPSC Telugu,0,5,bike review,Education,2027-01-01
+Andaman and Nicobar Islands,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Andhra Pradesh,health tips Telugu,12,5,bike review,Health & Fitness,2027-01-01
+Arunachal Pradesh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Assam,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Bihar,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Chandigarh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Chhattisgarh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Dadra and Nagar Haveli,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Daman and Diu,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Delhi,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Goa,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Gujarat,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Haryana,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Himachal Pradesh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Jammu & Kashmir,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Jharkhand,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Karnataka,health tips Telugu,3,5,bike review,Health & Fitness,2027-01-01
+Kerala,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Lakshadweep,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Madhya Pradesh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Maharashtra,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Manipur,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Meghalaya,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Mizoram,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Nagaland,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Odisha,health tips Telugu,1,5,bike review,Health & Fitness,2027-01-01
+Puducherry,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Punjab,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Rajasthan,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Sikkim,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Tamil Nadu,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Telangana,health tips Telugu,17,5,bike review,Health & Fitness,2027-01-01
+Tripura,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Uttar Pradesh,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Uttarakhand,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+West Bengal,health tips Telugu,0,5,bike review,Health & Fitness,2027-01-01
+Andaman and Nicobar Islands,bike review,77,5,bike review,Automobiles,2027-01-01
+Andhra Pradesh,bike review,33,5,bike review,Automobiles,2027-01-01
+Arunachal Pradesh,bike review,100,5,bike review,Automobiles,2027-01-01
+Assam,bike review,98,5,bike review,Automobiles,2027-01-01
+Bihar,bike review,97,5,bike review,Automobiles,2027-01-01
+Chandigarh,bike review,93,5,bike review,Automobiles,2027-01-01
+Chhattisgarh,bike review,96,5,bike review,Automobiles,2027-01-01
+Dadra and Nagar Haveli,bike review,100,5,bike review,Automobiles,2027-01-01
+Daman and Diu,bike review,100,5,bike review,Automobiles,2027-01-01
+Delhi,bike review,92,5,bike review,Automobiles,2027-01-01
+Goa,bike review,100,5,bike review,Automobiles,2027-01-01
+Gujarat,bike review,96,5,bike review,Automobiles,2027-01-01
+Haryana,bike review,96,5,bike review,Automobiles,2027-01-01
+Himachal Pradesh,bike review,97,5,bike review,Automobiles,2027-01-01
+Jammu & Kashmir,bike review,84,5,bike review,Automobiles,2027-01-01
+Jharkhand,bike review,97,5,bike review,Automobiles,2027-01-01
+Karnataka,bike review,81,5,bike review,Automobiles,2027-01-01
+Kerala,bike review,98,5,bike review,Automobiles,2027-01-01
+Lakshadweep,bike review,0,5,bike review,Automobiles,2027-01-01
+Madhya Pradesh,bike review,97,5,bike review,Automobiles,2027-01-01
+Maharashtra,bike review,95,5,bike review,Automobiles,2027-01-01
+Manipur,bike review,98,5,bike review,Automobiles,2027-01-01
+Meghalaya,bike review,100,5,bike review,Automobiles,2027-01-01
+Mizoram,bike review,100,5,bike review,Automobiles,2027-01-01
+Nagaland,bike review,100,5,bike review,Automobiles,2027-01-01
+Odisha,bike review,94,5,bike review,Automobiles,2027-01-01
+Puducherry,bike review,50,5,bike review,Automobiles,2027-01-01
+Punjab,bike review,95,5,bike review,Automobiles,2027-01-01
+Rajasthan,bike review,96,5,bike review,Automobiles,2027-01-01
+Sikkim,bike review,100,5,bike review,Automobiles,2027-01-01
+Tamil Nadu,bike review,55,5,bike review,Automobiles,2027-01-01
+Telangana,bike review,30,5,bike review,Automobiles,2027-01-01
+Tripura,bike review,97,5,bike review,Automobiles,2027-01-01
+Uttar Pradesh,bike review,96,5,bike review,Automobiles,2027-01-01
+Uttarakhand,bike review,96,5,bike review,Automobiles,2027-01-01
+West Bengal,bike review,99,5,bike review,Automobiles,2027-01-01
